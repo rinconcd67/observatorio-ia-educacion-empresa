@@ -1,6 +1,42 @@
 {
-  "checked_at": "2026-11-25T20:28:52.936Z",
+  "checked_at": "2026-12-01T00:05:11.857Z",
   "items": [
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "published_at": "2026-11-30T17:00:54.000Z",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published_at": "2026-11-30T17:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published_at": "2026-11-30T15:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "source": "OpenAI"
+    },
     {
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
@@ -14,39 +50,9 @@
       "source": "OpenAI"
     },
     {
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "published_at": "2026-11-24T11:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "published_at": "2026-11-24T00:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "published_at": "2026-11-23T17:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "published_at": "2026-11-19T18:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "published_at": "2026-11-19T17:00:00.000Z",
       "source": "Google AI"
     },
     {
@@ -66,12 +72,6 @@
       "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
       "published_at": "2026-11-12T21:31:57.000Z",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-      "published_at": "2026-11-10T20:52:56.000Z",
-      "source": "Microsoft Research"
     }
   ],
   "sources": [
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-11-25T20:28:52.936Z"
+      "last_successful_at": "2026-12-01T00:05:11.857Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-11-25T20:28:52.936Z"
+      "last_successful_at": "2026-12-01T00:05:11.857Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-11-25T20:28:52.936Z"
+      "last_successful_at": "2026-12-01T00:05:11.857Z"
     }
   ]
 }
