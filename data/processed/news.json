@@ -1,6 +1,12 @@
 {
-  "checked_at": "2026-12-01T00:05:11.857Z",
+  "checked_at": "2026-12-02T09:02:03.936Z",
   "items": [
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00.000Z",
+      "source": "OpenAI"
+    },
     {
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
       "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
@@ -44,12 +50,6 @@
       "source": "Google AI"
     },
     {
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published_at": "2026-11-24T13:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "published_at": "2026-11-23T17:00:00.000Z",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-01T00:05:11.857Z"
+      "last_successful_at": "2026-12-02T09:02:03.936Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-01T00:05:11.857Z"
+      "last_successful_at": "2026-12-02T09:02:03.936Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-01T00:05:11.857Z"
+      "last_successful_at": "2026-12-02T09:02:03.936Z"
     }
   ]
 }
