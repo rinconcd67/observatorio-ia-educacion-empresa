@@ -1,10 +1,22 @@
 {
-  "checked_at": "2026-12-04T19:43:43.396Z",
+  "checked_at": "2026-12-05T19:15:07.731Z",
   "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00.000Z",
+      "source": "OpenAI"
+    },
     {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "published_at": "2026-12-04T16:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "published_at": "2026-12-04T00:00:00.000Z",
       "source": "OpenAI"
     },
     {
@@ -30,18 +42,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "published_at": "2026-12-03T14:00:00.000Z",
       "source": "Google AI"
-    },
-    {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "published_at": "2026-12-03T12:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "source": "OpenAI"
     },
     {
       "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-04T19:43:43.396Z"
+      "last_successful_at": "2026-12-05T19:15:07.731Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-04T19:43:43.396Z"
+      "last_successful_at": "2026-12-05T19:15:07.731Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-04T19:43:43.396Z"
+      "last_successful_at": "2026-12-05T19:15:07.731Z"
     }
   ]
 }
