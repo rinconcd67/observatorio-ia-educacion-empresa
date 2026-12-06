@@ -1,5 +1,5 @@
 {
-  "reviewed_date": "2026-11-24",
+  "reviewed_date": "2026-12-06",
   "items": [
     {
       "id": "unesco-teachers-2024",
@@ -2002,6 +2002,360 @@
       "published_date": "2026-08-04",
       "publication_type": "report",
       "document_type": "institutional_report"
+    },
+    {
+      "id": "cepal-elac2028-digital-ai-agenda-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Agenda digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90550-agenda-digital-inteligencia-artificial-america-latina-caribe-elac2028",
+      "topic": "policy",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/CMSI.10/4 y resumen oficial recuperados mediante el índice del buscador (diciembre de 2026, 15 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/CMSI.10/4 and summary retrieved through the search index (December 2026, 15 pages); direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Agenda Digital e Inteligencia Artificial eLAC2028",
+        "summary": "Hoja de ruta intergubernamental aprobada en la X Conferencia Ministerial sobre la Sociedad de la Información y la Transformación Digital (São Paulo, 1 y 2 de diciembre de 2026). Integra transversalmente la inteligencia artificial en 36 objetivos y 11 metas hacia 2028, priorizando infraestructura de datos, soberanía digital gestionada y desarrollo productivo.",
+        "takeaways": [
+          "36 objetivos y 11 metas estratégicas hacia 2028",
+          "IA transversal en cooperación regional eLAC",
+          "Prioridad en infraestructura de datos y desarrollo productivo"
+        ],
+        "audience": "Ministerios, organismos digitales regionales e investigadores de políticas públicas"
+      },
+      "en": {
+        "title": "Digital and AI Agenda for Latin America and the Caribbean (eLAC2028)",
+        "summary": "Intergovernmental roadmap adopted at the Tenth Ministerial Conference on the Information Society and Digital Transformation (São Paulo, 1–2 December 2026). It integrates artificial intelligence across 36 objectives and 11 strategic targets through 2028, prioritising data infrastructure, managed digital sovereignty and productive development.",
+        "takeaways": [
+          "36 objectives and 11 strategic targets through 2028",
+          "Cross-cutting AI priorities across regional eLAC cooperation",
+          "Focus on data infrastructure and productive transformation"
+        ],
+        "audience": "Ministries, regional digital agencies and public policy researchers"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 15,
+      "edition": "LC/CMSI.10/4",
+      "institutional_author": "NU. CEPAL",
+      "publication_type": "report",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "cepal-connect-to-transform-value-ai-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "De conectar a transformar: apropiación de valor en la era de la inteligencia artificial",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90524-conectar-transformar-apropiacion-valor-la-era-la-inteligencia-artificial",
+      "topic": "policy",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/CMSI.10/3 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 195 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/CMSI.10/3 and summary retrieved through the search index (November 2026, 195 pages); direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "De conectar a transformar: apropiación de valor con IA",
+        "summary": "Documento institucional de posición preparado para la X Conferencia Ministerial sobre la Sociedad de la Información. Plantea que conectar a la región ya no basta: es preciso construir capacidades selectivas para integrarse a la cadena global de la IA, transformar procesos productivos y gestionar interdependencias tecnológicas sin perder margen de decisión.",
+        "takeaways": [
+          "Transitar de conectividad básica a transformación productiva",
+          "Apropiación económica y capacidades selectivas en IA",
+          "Soberanía digital entendida como gestión de interdependencias"
+        ],
+        "audience": "Decisores públicos, direcciones de innovación y centros de estudio regional"
+      },
+      "en": {
+        "title": "From connectivity to transformation: value appropriation in the AI era",
+        "summary": "Institutional position document prepared for the Tenth Ministerial Conference on the Information Society. It argues that basic connectivity is no longer enough: the region needs selective capabilities to join the global AI value chain, transform productive processes and manage technological interdependencies.",
+        "takeaways": [
+          "Shift from basic connectivity to productive transformation",
+          "Value retention and selective AI capability building",
+          "Digital sovereignty framed as managing interdependencies"
+        ],
+        "audience": "Policymakers, innovation leaders and regional research centres"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 195,
+      "edition": "LC/CMSI.10/3",
+      "institutional_author": "NU. CEPAL",
+      "publication_type": "report",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "cepal-digital-transformation-elac2026-2028-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Estado de la transformación digital en América Latina y el Caribe: seguimiento de la Agenda Digital para América Latina y el Caribe (eLAC2026) y bases para eLAC2028",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90534-estado-la-transformacion-digital-america-latina-caribe-seguimiento-la-agenda",
+      "topic": "policy",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/125 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 67 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/125 and summary retrieved through the search index (November 2026, 67 pages); direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Estado de la transformación digital: balance eLAC2026 y bases eLAC2028",
+        "summary": "Informe técnico de seguimiento que evalúa el avance de las metas e indicadores de la Agenda Digital eLAC2026 en conectividad, gobernanza, seguridad digital, adopción empresarial de tecnologías e inteligencia artificial, estableciendo la línea de base para el ciclo eLAC2028.",
+        "takeaways": [
+          "Evaluación comparativa del cumplimiento de metas eLAC2026",
+          "Brechas regionales en adopción tecnológica, seguridad y gobernanza",
+          "Insumos técnicos y métricas de partida para eLAC2028"
+        ],
+        "audience": "Equipos de gobierno digital, estadística oficial y análisis multilateral"
+      },
+      "en": {
+        "title": "State of digital transformation: eLAC2026 review and eLAC2028 foundations",
+        "summary": "Technical monitoring report assessing progress toward eLAC2026 targets across connectivity, governance, digital security, enterprise technology adoption and artificial intelligence, establishing the analytical baseline for eLAC2028.",
+        "takeaways": [
+          "Comparative assessment of eLAC2026 target implementation",
+          "Regional gaps in technology adoption, security and governance",
+          "Technical baseline inputs for the eLAC2028 cycle"
+        ],
+        "audience": "Digital government teams, official statistics offices and policy analysts"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 67,
+      "edition": "LC/TS.2026/125",
+      "institutional_author": "NU. CEPAL",
+      "publication_type": "report",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "cepal-enterprise-ai-adoption-lac-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Adopción de la inteligencia artificial en empresas de América Latina: análisis comparativo regional e internacional",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90522-adopcion-la-inteligencia-artificial-empresas-america-latina-analisis-comparativo",
+      "topic": "business",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/122 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 75 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se incorporaron sus estimaciones a las series estadísticas de Eurostat ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/122 and summary retrieved through the search index (November 2026, 75 pages); direct automated opening of cepal.org returned HTTP 403. Its estimates were not merged into Eurostat statistical series and the PDF was not read in full."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Adopción empresarial de IA en América Latina: comparativa regional e internacional",
+        "summary": "Estudio comparativo sobre el uso efectivo de inteligencia artificial en empresas de 17 países latinoamericanos frente al referente de la OCDE. Reporta brechas marcadas entre economías y por tamaño de empresa —con rezago crítico en mipymes— y propone medidas de medición estadística, talento, asistencia técnica y financiamiento.",
+        "takeaways": [
+          "Comparativa de adopción empresarial en 17 países frente a la OCDE",
+          "Asimetrías profundas entre grandes empresas y mipymes",
+          "Agenda de talento, asistencia técnica y medición homogénea"
+        ],
+        "audience": "Cámaras empresariales, mipymes, agencias productivas y consultores"
+      },
+      "en": {
+        "title": "Enterprise AI adoption in Latin America: regional and international comparison",
+        "summary": "Comparative study of effective AI adoption across enterprises in 17 Latin American countries benchmarked against OECD averages. It highlights wide disparities across countries and firm sizes—with acute barriers for MSMEs—and outlines policy recommendations on measurement, human capital, technical assistance and finance.",
+        "takeaways": [
+          "Enterprise AI adoption benchmarked across 17 LAC countries vs OECD",
+          "Sharp structural gap between large firms and MSMEs",
+          "Policy agenda on measurement, skills, technical support and finance"
+        ],
+        "audience": "Business associations, MSMEs, productivity agencies and advisors"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 75,
+      "edition": "LC/TS.2026/122",
+      "authors": [
+        "Juan Jung",
+        "Raúl L. Katz",
+        "Ramiro Valencia"
+      ],
+      "publication_type": "report",
+      "document_type": "research_report"
+    },
+    {
+      "id": "cepal-hpc-digital-infrastructure-lac-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Infraestructura digital para la era de la inteligencia artificial. Computación de alto rendimiento en América Latina: estado del arte, perspectivas y oportunidades de cooperación",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90523-infraestructura-digital-la-era-la-inteligencia-artificial-computacion-alto",
+      "topic": "research",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/123 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 61 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/123 and summary retrieved through the search index (November 2026, 61 pages); direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Computación de alto rendimiento e infraestructura digital para la IA",
+        "summary": "Examina la computación de alto rendimiento (HPC) como infraestructura estratégica para investigación científica, entrenamiento de modelos y desarrollo tecnológico en América Latina. Distingue el cómputo científico de los centros de datos comerciales e identifica oportunidades de cooperación regional.",
+        "takeaways": [
+          "Diferencia entre HPC científica y centros de datos comerciales",
+          "Diagnóstico regional de capacidades e inversión en cómputo",
+          "Modelos de cooperación y gobernanza compartida de infraestructura"
+        ],
+        "audience": "Universidades, consorcios científicos, ministerios de ciencia y CTOs"
+      },
+      "en": {
+        "title": "High-performance computing and digital infrastructure for AI in Latin America",
+        "summary": "Examines high-performance computing (HPC) as strategic infrastructure for scientific research, model training and technological development in Latin America. It distinguishes scientific supercomputing from commercial cloud data centres and identifies regional cooperation models.",
+        "takeaways": [
+          "Distinguishes scientific HPC from commercial cloud centres",
+          "Regional diagnosis of compute capacity and investment gaps",
+          "Shared governance and regional cooperation opportunities"
+        ],
+        "audience": "Universities, research consortia, science ministries and CTOs"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 61,
+      "edition": "LC/TS.2026/123",
+      "authors": [
+        "Sebastián M. Cabello",
+        "Diego Ros Rooney"
+      ],
+      "publication_type": "report",
+      "document_type": "research_report"
+    },
+    {
+      "id": "cepal-ai-value-chain-competitiveness-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "La cadena de valor de la inteligencia artificial: tensiones geopolíticas y la carrera por la competitividad de América Latina y el Caribe en el mundo",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90496-la-cadena-valor-la-inteligencia-artificial-tensiones-geopoliticas-la-carrera-la",
+      "topic": "business",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/117 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 211 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/117 and summary retrieved through the search index (November 2026, 211 pages); direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Cadena de valor de la IA, geopolítica y competitividad regional",
+        "summary": "Modela y cuantifica la transformación de la industria digital global impulsada por la inteligencia artificial —desde equipamiento e infraestructura de cómputo hasta datos y modelos fundacionales— evaluando la posición asimétrica de América Latina y las opciones estratégicas de competitividad industrial.",
+        "takeaways": [
+          "Estructura económica completa de la cadena industrial de la IA",
+          "Concentración geopolítica de cómputo, talento y modelos",
+          "Marco cuantitativo para políticas productivas y competitividad"
+        ],
+        "audience": "Directivos estratégicos, economistas industriales y organismos de desarrollo"
+      },
+      "en": {
+        "title": "The AI value chain, geopolitics and Latin American competitiveness",
+        "summary": "Models and quantifies the industrial transformation triggered by AI across hardware, compute infrastructure, data and foundation models, assessing Latin America’s asymmetric position and strategic policy options for global competitiveness.",
+        "takeaways": [
+          "End-to-end industrial structure of the global AI value chain",
+          "Geopolitical concentration in compute, talent and models",
+          "Analytical framework for industrial and competitiveness policies"
+        ],
+        "audience": "Strategy leaders, industrial economists and development agencies"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 211,
+      "edition": "LC/TS.2026/117",
+      "authors": [
+        "Raúl L. Katz",
+        "Fernando Callorda",
+        "Ramiro Valencia"
+      ],
+      "publication_type": "report",
+      "document_type": "research_report"
+    },
+    {
+      "id": "cepal-ilpes-ai-public-management-foresight-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Inteligencia artificial y prospectiva en la gestión pública de América Latina y el Caribe",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90449-inteligencia-artificial-prospectiva-la-gestion-publica-america-latina-caribe",
+      "topic": "policy",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/105 (Serie Gestión Pública N° 105, ILPES/CEPAL, 28 de octubre de 2026, 97 páginas) recuperada mediante el índice del buscador; la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/105 (Public Management Series No. 105, ILPES/ECLAC, 28 October 2026, 97 pages) retrieved through the search index; direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Inteligencia artificial y prospectiva en la gestión pública",
+        "summary": "Analiza cómo las instituciones públicas de América Latina y el Caribe incorporan la inteligencia artificial en su función prospectiva y planificación estratégica, con base en una consulta regional aplicada a más de 2.000 actores públicos. Examina brechas metodológicas, gobernanza de datos y coordinación estatal.",
+        "takeaways": [
+          "Consulta regional a más de 2.000 actores del sector público",
+          "Contraste entre velocidad de adopción técnica y madurez estatal",
+          "Requisitos de gobernanza de datos y capacidad prospectiva"
+        ],
+        "audience": "Escuelas de gobierno, oficinas de planificación pública y docentes de gestión"
+      },
+      "en": {
+        "title": "Artificial intelligence and foresight in Latin American public management",
+        "summary": "Examines how public institutions across Latin America and the Caribbean integrate AI into strategic foresight and planning, drawing on a regional consultation of more than 2,000 public-sector actors. Highlights methodological deficits, data governance requirements and institutional coordination.",
+        "takeaways": [
+          "Regional consultation covering over 2,000 public-sector actors",
+          "Gap between adoption pace and institutional foresight maturity",
+          "Data governance and public-sector planning capabilities"
+        ],
+        "audience": "Schools of government, public planning offices and management faculty"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "published_date": "2026-10-28",
+      "pages": 97,
+      "edition": "LC/TS.2026/105",
+      "authors": [
+        "Javier Enrique Medina Vásquez",
+        "Carlos Sandoval",
+        "Carlos Ocampo Arango"
+      ],
+      "publication_type": "report",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "cepal-dlab-public-sector-ai-guide-2026",
+      "organization": "CEPAL",
+      "year": 2026,
+      "original_title": "Guía de implementación de proyectos de inteligencia artificial en el sector público",
+      "original_language": "es",
+      "source_url": "https://www.cepal.org/es/publicaciones/90149-guia-implementacion-proyectos-inteligencia-artificial-sector-publico",
+      "topic": "ethics",
+      "review_scope": "official_summary",
+      "review_note": {
+        "es": "Ficha, signatura LC/TS.2026/33 (julio de 2026, 57 páginas, CEPAL / DLAB / GIZ) recuperada mediante el índice del buscador; la apertura directa automatizada de cepal.org devolvió HTTP 403. No se alojó ni se leyó el PDF completo.",
+        "en": "Official record, symbol LC/TS.2026/33 (July 2026, 57 pages, ECLAC / DLAB / GIZ) retrieved through the search index; direct automated opening of cepal.org returned HTTP 403. Neither the PDF nor its full text was hosted or read."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
+      "es": {
+        "title": "Guía práctica de proyectos de IA en el sector público (CEPAL / DLAB)",
+        "summary": "Herramienta operativa elaborada por CEPAL y GIZ a través de DLAB para traducir principios éticos en decisiones verificables dentro de la administración pública. Estructura una ruta de tres fases —Explorar, Desarrollar y Entorno real— con listas de verificación, control de sesgos y criterios de madurez para superar la fase piloto.",
+        "takeaways": [
+          "Ruta operativa en tres fases: explorar, desarrollar y escalar",
+          "Listas de verificación ética, mitigación de sesgos y rendición de cuentas",
+          "Criterios de madurez digital para evitar proyectos piloto aislados"
+        ],
+        "audience": "Equipos de transformación digital pública, auditoría ética y formación"
+      },
+      "en": {
+        "title": "Practical guide for implementing AI projects in the public sector",
+        "summary": "Operational guide developed by ECLAC and GIZ through DLAB to translate ethical principles into auditable public-sector decisions. Organises delivery into three phases—Explore, Develop and Live environment—with checklists, bias safeguards and digital-maturity criteria to move beyond isolated pilots.",
+        "takeaways": [
+          "Three-phase operational workflow: explore, develop and scale",
+          "Ethical checklists, bias mitigation and accountability controls",
+          "Digital maturity criteria to avoid dead-end pilots"
+        ],
+        "audience": "Public digital transformation teams, ethics auditors and trainers"
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06",
+      "pages": 57,
+      "edition": "LC/TS.2026/33",
+      "authors": [
+        "Andrés Clavijo"
+      ],
+      "publication_type": "guide",
+      "document_type": "practitioner_guide"
     }
   ]
 }
