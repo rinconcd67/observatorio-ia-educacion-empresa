@@ -1,5 +1,5 @@
 {
-  "reviewed_date": "2026-11-24",
+  "reviewed_date": "2026-12-06",
   "scope": {
     "es": "Selección mundial de recursos oficiales para educación, competencias y empresa. Los enlaces permiten consultar fuentes externas; no implican una alianza institucional.",
     "en": "A worldwide selection of official resources for education, skills and business. Links provide access to external sources; they do not imply an institutional partnership."
@@ -541,6 +541,57 @@
       },
       "reviewed_date": "2026-11-24",
       "added_date": "2026-11-24"
+    },
+    {
+      "id": "claude-academy",
+      "name": "Anthropic · Claude Academy",
+      "region": "global",
+      "type": "skills",
+      "url": "https://academy.claude.com/es",
+      "es": {
+        "title": "Formación gratuita y marco 4D",
+        "description": "Plataforma educativa oficial de Anthropic con cursos gratuitos en español e inglés sobre fluidez en IA, uso docente, aprendizaje estudiantil y equipos humano-agente."
+      },
+      "en": {
+        "title": "Free AI education and 4D framework",
+        "description": "Anthropic's official learning portal offering free courses in Spanish and English on AI fluency, teaching, student learning and human-agent teams."
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06"
+    },
+    {
+      "id": "openai-academy",
+      "name": "OpenAI Academy",
+      "region": "global",
+      "type": "skills",
+      "url": "https://academy.openai.com/pages/courses",
+      "es": {
+        "title": "Rutas gratuitas de IA aplicada",
+        "description": "Academia oficial gratuita de OpenAI con cursos prácticos sobre fundamentos, flujos de trabajo, agentes y educación con insignias de finalización."
+      },
+      "en": {
+        "title": "Free applied AI pathways",
+        "description": "OpenAI's official free learning academy offering practical courses on foundations, workflows, agents and education with completion badges."
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06"
+    },
+    {
+      "id": "google-ai-skills",
+      "name": "Google AI Skills",
+      "region": "global",
+      "type": "skills",
+      "url": "https://ai.google/learn-ai-skills/",
+      "es": {
+        "title": "Cursos gratuitos de Google AI y Google Skills",
+        "description": "Centro oficial de formación en IA de Google que reúne cursos gratuitos sobre IA generativa, grandes modelos de lenguaje, IA responsable y rutas técnicas."
+      },
+      "en": {
+        "title": "Free Google AI and Google Skills training",
+        "description": "Google's official AI learning hub bringing together free courses on generative AI, large language models, responsible AI and technical pathways."
+      },
+      "added_date": "2026-12-06",
+      "reviewed_date": "2026-12-06"
     }
   ]
 }

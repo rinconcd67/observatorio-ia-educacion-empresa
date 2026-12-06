@@ -256,3 +256,12 @@ test('build ships the two pedagogical images and relative primary navigation for
     assert.equal(ui.element('created-section').hidden, true);
   }
 });
+
+test('newsletter form enforces explicit consent markup and remains safe without an active endpoint', () => {
+  for (const locale of ['es', 'en']) {
+    const ui = mount(locale);
+    const html = ui.element('newsletter').innerHTML;
+    assert.match(html, /id="newsletter-consent" type="checkbox" required/);
+    assert.match(html, /Anthropic|OpenAI/);
+  }
+});

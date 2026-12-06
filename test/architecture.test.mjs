@@ -17,7 +17,7 @@ test("la navegación agrupa las vistas en los cuatro pilares arquitectónicos y 
   }
 });
 
-test("en la vista Global el explorador de datos precede al hub de capas y el panel de noticias inicia colapsado", () => {
+test("en la vista Global el explorador de datos precede al hub de capas y la portada muestra el banner de noticias visible", () => {
   for (const html of [siteEs, siteEn]) {
     const portalIdx = html.indexOf('id="editorial-portal"');
     const explorerIdx = html.indexOf('id="data-explorer"');
@@ -25,7 +25,8 @@ test("en la vista Global el explorador de datos precede al hub de capas y el pan
     const hubIdx = html.indexOf('id="ecosystem-hub"');
     assert.ok(portalIdx > 0 && explorerIdx > portalIdx, "data-explorer debe seguir a editorial-portal");
     assert.ok(mapIdx > explorerIdx && hubIdx > mapIdx, "ecosystem-hub debe ubicarse después del mapa y gráficos globales");
-    assert.ok(html.includes("showNews(false);"), "El radar de noticias debe iniciar colapsado bajo demanda");
+    assert.ok(html.includes('id="news-banner"'), "La portada debe incluir el banner visible de noticias");
+    assert.ok(!html.includes("news-launcher"), "No debe existir el botón flotante ocultando las noticias");
   }
 });
 

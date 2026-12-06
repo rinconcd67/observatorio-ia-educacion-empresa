@@ -12,6 +12,6 @@ La fecha editorial y el alcance de lectura se declaran con su precisión real. L
 
 Las menciones analíticas a tecnologías o empresas en documentos institucionales no equivalen a recomendar o alojar publicaciones comerciales. El criterio se aplica al origen editorial y a la finalidad del recurso, no al borrado de toda mención contextual de una marca.
 
-## Excepción autorizada: cursos gratuitos de Google
+## Excepción autorizada: academias gratuitas de Anthropic, Google y OpenAI
 
-El responsable autoriza expresamente enlazar los cursos gratuitos oficiales de Google: Introducción a la IA generativa, Machine Learning Crash Course y Google AI Educator Series. Se publican fichas propias y enlaces oficiales; no se alojan sus materiales. La marca comercial no excluye estos enlaces formativos. Se distinguen gratuidad del curso, idioma, credenciales y posibles costos de servicios o funciones utilizadas. Esta excepción no reincorpora libros, informes ni otros proveedores retirados.
+Por decisión expresa del responsable (24 de noviembre de 2026 y ampliación del 6 de diciembre de 2026), se autoriza enlazar los cursos gratuitos y abiertos de las academias oficiales de Anthropic (`Claude Academy`), Google (`Google Skills` / `Google AI`) y OpenAI (`OpenAI Academy`). Se publican fichas propias y enlaces oficiales; no se alojan sus materiales ni existe patrocinio o alianza institucional. La marca comercial no excluye estos enlaces formativos abiertos al público. Se distinguen gratuidad del curso, idioma real de impartición, credenciales y posibles costos de servicios o funciones adicionales. Esta excepción no reincorpora libros, informes ni otros proveedores comerciales retirados.

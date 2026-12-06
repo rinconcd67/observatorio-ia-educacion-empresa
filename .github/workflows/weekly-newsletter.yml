@@ -1,0 +1,37 @@
+name: Preparar borrador semanal del boletin
+
+on:
+  schedule:
+    - cron: "15 10 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  draft-newsletter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Obtener repositorio
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Configurar Node.js
+        uses: actions/setup-node@53b83947a5a98c8f1131224569241395b0320930 # v6.3.0
+        with:
+          node-version: "24"
+          cache: npm
+      - name: Generar borradores ES y EN del boletin semanal
+        run: node src/generate-newsletter.mjs
+      - name: Subir borradores para revision humana
+        uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f # v7.0.0
+        with:
+          name: weekly-newsletter-drafts
+          path: |
+            reports/newsletter-draft-es.md
+            reports/newsletter-draft-en.md
+            reports/newsletter-draft-es.html
+            reports/newsletter-draft-en.html
+            reports/newsletter-draft-bilingual.md
+            reports/newsletter-draft-bilingual.html
+            data/processed/newsletter.json
+          retention-days: 30

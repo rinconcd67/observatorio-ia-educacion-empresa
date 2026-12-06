@@ -2,7 +2,8 @@
 .skills-hero { display: grid; grid-template-columns: 1.6fr 1fr; gap: 3rem; padding: 4rem 0; border-bottom: 1px solid #dce4ee; }
 .skills h1 { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.09; max-width: 17ch; margin: 1rem 0 1.4rem; }
 .skills .deck { max-width: 60ch; }
-.skill-hero-note { background: #eaf9f4; color: #14243a; border-radius: 14px; padding: 2rem; align-self: center; border-top: 4px solid #008579; }
+.skill-hero-note { background: #eaf9f4; color: #14243a; border-radius: 14px; padding: 1.75rem; align-self: center; border-top: 4px solid #008579; }
+.skills-hero-photo { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; margin-bottom: 1.25rem; box-shadow: 0 10px 24px rgba(20, 36, 58, .10); }
 .skill-hero-note strong { font-size: 4.5rem; font-weight: 750; line-height: 1.2; display: block; color: #00766b; letter-spacing: -.06em; }
 .skill-hero-note p { color: inherit; }
 .skill-hero-note small { color: #47645d; }

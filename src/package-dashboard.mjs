@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import { readJson, writeText } from "./lib/io.mjs";
 import { renderPortalFallback } from "./lib/portal-fallback.mjs";
+import { buildNewsletterEdition } from "./generate-newsletter.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const templateDirectory = join(root, "src", "dashboard");
@@ -161,6 +162,9 @@ async function packageDashboard() {
   };
   const visitsConfig = await readFile(join(root, "src/public/assets/visits-config.js"), "utf8");
   const visits = await readFile(join(root, "src/public/assets/visits.js"), "utf8");
+  const impactConfig = await readFile(join(root, "src/public/assets/impact-config.js"), "utf8");
+  const impactEvents = await readFile(join(root, "src/public/assets/impact-events.js"), "utf8");
+  const newsletterConfig = await readFile(join(root, "src/public/assets/newsletter-config.js"), "utf8");
   const discoveryCore = await readFile(join(templateDirectory, "discovery-core.js"), "utf8");
   const discovery = await readFile(join(templateDirectory, "discovery.js"), "utf8");
   const discoveryCss = await readFile(join(templateDirectory, "discovery.css"), "utf8");
@@ -181,7 +185,9 @@ async function packageDashboard() {
     news_checked_at: news.checked_at,
     library_reviewed_date: library.reviewed_date,
   };
+  const newsletterEdition = buildNewsletterEdition({ snapshot: current, news, library, skills });
   const runtime = [
+    "window.OBSERVATORY_NEWSLETTER=" + safeJson(newsletterEdition) + ";",
     "window.OBSERVATORY_NEWS=" + safeJson(news) + ";",
     "window.OBSERVATORY_CHANGES=" + safeJson(change) + ";",
     "window.OBSERVATORY_EDITORIAL_FRESHNESS=" + safeJson(editorialFreshness) + ";",
@@ -202,9 +208,12 @@ async function packageDashboard() {
     cepalJs,
     stanfordScholarJs,
     discoveryCore,
+    newsletterConfig,
     discovery,
     visitsConfig,
     visits,
+    impactConfig,
+    impactEvents,
   ].join("\n");
   const outputs = {};
   for (const localeName of ["es", "en"]) {
