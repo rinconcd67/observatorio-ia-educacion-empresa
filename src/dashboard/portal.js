@@ -19,7 +19,7 @@
   const card=(n,title,body,view,label)=>`<article class="insight-card"><span class="insight-number">0${n}</span><h3>${esc(title)}</h3><p>${esc(body)}</p>${link(view,label)}</article>`;
   const newsCard=r=>`<article class="news-card"><div class="news-meta"><span>${esc(r.source)}</span><time datetime="${esc(r.published_at)}">${date(r.published_at)}</time></div><h3><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(es?(r.title_es||r.title):(r.title_en||r.title))}</a></h3>${r.library_id?`<p class="news-curated">${r.status==='legacy'?say("Legacy · informe ya incorporado a la biblioteca","Legacy · report already in the library"):say("Selección editorial · informe en biblioteca","Editorial selection · report in library")}</p><a class="news-library-link" href="${es?"biblioteca/":"library/"}${esc(r.library_id)}/">${say("Leer ficha del informe","Read the report record")} →</a>`:""}<span class="news-read">${say('Leer en la fuente','Read at source')} ↗</span></article>`;
   const bannerRows = headlineRows.slice(0, 4);
-  const libCount = window.OBSERVATORY_LIBRARY?.items?.length ?? 53;
+  const libCount = window.OBSERVATORY_LIBRARY?.items?.length ?? 61;
   const skillsCount = window.OBSERVATORY_SKILLS?.items?.length ?? 14;
   document.getElementById('editorial-portal').innerHTML=`
     <section id="news-banner" class="news-banner" aria-label="${say('Actualidad oficial en IA','Official AI headlines')}">
