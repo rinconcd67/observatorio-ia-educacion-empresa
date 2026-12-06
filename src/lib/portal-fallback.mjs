@@ -29,7 +29,7 @@ export function renderPortalFallback(localeName, catalogue) {
         </div>
         <p class="hero-footnote">${say('Fuentes oficiales. Mirada global. Conexión latinoamericana.', 'Official sources. Global perspective. Latin American connections.')}</p>
       </div>
-      <figure class="hero-art"><img src="${es ? '' : '../'}assets/learning-together.webp" width="1536" height="1024" alt="${say('Personas conectando aprendizaje, investigación y trabajo alrededor de un computador.', 'People connecting learning, research and work around a computer.')}" fetchpriority="high"><figcaption>${say('Aprender. Compartir. Transformar.', 'Learn. Share. Transform.')}</figcaption></figure>
+      <figure class="hero-art"><img src="${es ? '' : '../'}assets/learning-together.webp" width="1200" height="800" alt="${say('Sala situacional de gobernanza de IA: cinco directivos consultan asistentes de IA ante un muro panorámico con videoconferencia internacional, mapa mundial e indicadores comparativos.', 'AI governance situation room: five executives consult AI assistants beneath a panoramic wall display showing an international videoconference, world map and comparative indicators.')}" fetchpriority="high"><figcaption>${say('Evidencia abierta. Decisión humana.', 'Open evidence. Human judgement.')}</figcaption></figure>
     </section>
     <section class="editorial-section" aria-labelledby="static-sources-title">
       <p class="eyebrow">${say('UNA MIRADA AL MUNDO', 'A WINDOW ON THE WORLD')}</p>
