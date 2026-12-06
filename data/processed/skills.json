@@ -1,5 +1,5 @@
 {
-  "reviewed_date": "2026-11-24",
+  "reviewed_date": "2026-12-06",
   "items": [
     {
       "id": "elements-ai-intro",
@@ -185,7 +185,473 @@
         ],
         "practice": "Observatory proposal: adapt a session to your subject and document its objective, human review and an alternative without paid tools."
       }
+    },
+    {
+      "id": "anthropic-ai-fluency-foundations",
+      "provider": "Anthropic · Claude Academy",
+      "source_url": "https://academy.claude.com/es/courses/ai-fluency-framework-foundations",
+      "evidence_urls": [
+        "https://academy.claude.com/es/courses/ai-fluency-framework-foundations",
+        "https://academy.claude.com/es"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "es",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "start"
+      ],
+      "es": {
+        "title": "AI Fluency: Marco y fundamentos",
+        "summary": "Colaboración efectiva, ética y segura con IA mediante el marco 4D: Delegación, Descripción, Discernimiento y Diligencia.",
+        "duration": "14 lecciones · 4 h · 1 cuestionario.",
+        "prerequisites": "Nivel introductorio; sin requisitos técnicos declarados.",
+        "access": "Acceso gratuito en Claude Academy; requiere iniciar sesión para guardar el progreso.",
+        "credential": "Insignia y certificado de finalización gratuitos al superar el cuestionario del curso (reconocimiento de finalización; no equivale a certificación profesional acreditada).",
+        "cost_note": "Curso gratuito del equipo de educación de Anthropic; no requiere suscripción de pago.",
+        "outcomes": [
+          "Aplicar el marco 4D a tareas reales",
+          "Distinguir automatización, aumento y agencia",
+          "Verificar resultados y asumir diligencia ética"
+        ],
+        "practice": "Propuesta del observatorio: documenta un encargo cotidiano aplicando las cuatro D y señala qué parte exige revisión humana obligatoria."
+      },
+      "en": {
+        "title": "AI Fluency: Framework and foundations",
+        "summary": "Effective, ethical and safe collaboration with AI through the 4D framework: Delegation, Description, Discernment and Diligence.",
+        "duration": "14 lessons · 4 hr · 1 quiz.",
+        "prerequisites": "Introductory level; no technical prerequisites stated.",
+        "access": "Free access on Claude Academy; sign-in required to save progress.",
+        "credential": "Free completion badge and certificate upon passing the course quiz (recognition of completion, not a formal professional certification).",
+        "cost_note": "Free course from Anthropic's education team; no paid subscription required.",
+        "outcomes": [
+          "Apply the 4D framework to real tasks",
+          "Distinguish automation, augmentation and agency",
+          "Verify outputs and uphold ethical diligence"
+        ],
+        "practice": "Observatory proposal: document an everyday task using the 4D framework and identify where human review is mandatory."
+      }
+    },
+    {
+      "id": "anthropic-ai-fluency-educators",
+      "provider": "Anthropic · Claude Academy",
+      "source_url": "https://academy.claude.com/es/courses/ai-fluency-for-educators",
+      "evidence_urls": [
+        "https://academy.claude.com/es/courses/ai-fluency-for-educators",
+        "https://academy.claude.com/collections/higher-education"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "es",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "teach"
+      ],
+      "es": {
+        "title": "AI Fluency para educadores",
+        "summary": "Aplicación del marco 4D al diseño de cursos, materiales de aprendizaje y práctica docente responsable.",
+        "duration": "4 lecciones · 1.5 h · 1 cuestionario.",
+        "prerequisites": "Sin requisitos previos declarados; útil conocer nociones básicas del marco 4D.",
+        "access": "Acceso gratuito en Claude Academy; cuenta gratuita para registrar avances.",
+        "credential": "Insignia de finalización gratuita tras completar lecciones y cuestionario.",
+        "cost_note": "Curso gratuito; algunas prácticas sugeridas pueden requerir acceso a herramientas con límites de uso.",
+        "outcomes": [
+          "Trasladar el marco 4D al diseño curricular",
+          "Crear un documento de contexto docente reutilizable",
+          "Integrar supervisión humana en actividades y evaluación"
+        ],
+        "practice": "Propuesta del observatorio: redacta una guía breve de uso permitido y prohibido de IA para una de tus asignaturas con criterios de evaluación humana."
+      },
+      "en": {
+        "title": "AI Fluency for educators",
+        "summary": "Applying the 4D framework to course design, learning materials and responsible teaching practice.",
+        "duration": "4 lessons · 1.5 hr · 1 quiz.",
+        "prerequisites": "No prerequisites stated; basic familiarity with the 4D framework is helpful.",
+        "access": "Free access on Claude Academy; free account to save progress.",
+        "credential": "Free completion badge after finishing lessons and quiz.",
+        "cost_note": "Free course; some suggested exercises may involve tools subject to usage limits.",
+        "outcomes": [
+          "Translate the 4D framework into curriculum design",
+          "Create a reusable teaching context document",
+          "Embed human oversight in activities and assessment"
+        ],
+        "practice": "Observatory proposal: draft a short permitted-and-prohibited AI guideline for one of your courses with explicit human grading criteria."
+      }
+    },
+    {
+      "id": "anthropic-ai-fluency-students",
+      "provider": "Anthropic · Claude Academy",
+      "source_url": "https://academy.claude.com/es/courses/ai-fluency-for-students",
+      "evidence_urls": [
+        "https://academy.claude.com/es/courses/ai-fluency-for-students",
+        "https://academy.claude.com/collections/higher-education"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "es",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "teach",
+        "start"
+      ],
+      "es": {
+        "title": "AI Fluency para estudiantes",
+        "summary": "Desarrollo de criterio académico, aprendizaje activo y preparación profesional colaborando de forma responsable con IA.",
+        "duration": "5 lecciones · 3 h · 1 cuestionario.",
+        "prerequisites": "Sin requisitos previos.",
+        "access": "Acceso gratuito en Claude Academy con registro gratuito para guardar progreso.",
+        "credential": "Insignia de finalización gratuita tras superar el cuestionario.",
+        "cost_note": "Curso gratuito para estudiantes y público general; el uso intensivo de asistentes puede sujetarse a límites de cuota de la plataforma.",
+        "outcomes": [
+          "Usar la IA como apoyo de estudio sin delegar el pensamiento crítico",
+          "Contrastar fuentes y detectar errores",
+          "Declarar con transparencia la asistencia tecnológica"
+        ],
+        "practice": "Propuesta del observatorio: resume un artículo académico por tu cuenta y usa una consulta guiada para contrastar tres preguntas críticas sin copiar texto."
+      },
+      "en": {
+        "title": "AI Fluency for students",
+        "summary": "Building academic judgement, active learning and career readiness through responsible AI collaboration.",
+        "duration": "5 lessons · 3 hr · 1 quiz.",
+        "prerequisites": "No prerequisites.",
+        "access": "Free access on Claude Academy with free registration to save progress.",
+        "credential": "Free completion badge upon passing the quiz.",
+        "cost_note": "Free course for students and general learners; intensive assistant usage may be subject to platform usage limits.",
+        "outcomes": [
+          "Use AI as a study partner without offloading critical thinking",
+          "Verify sources and catch errors",
+          "Disclose technological assistance transparently"
+        ],
+        "practice": "Observatory proposal: summarise an academic paper yourself first, then test three critical questions without copying generated prose."
+      }
+    },
+    {
+      "id": "anthropic-human-agent-teams",
+      "provider": "Anthropic · Claude Academy",
+      "source_url": "https://academy.claude.com/es/courses/building-effective-human-agent-teams",
+      "evidence_urls": [
+        "https://academy.claude.com/es/courses/building-effective-human-agent-teams",
+        "https://academy.claude.com/courses/building-effective-human-agent-teams"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "es",
+      "cost": "free",
+      "level": "intermediate",
+      "routes": [
+        "work",
+        "build"
+      ],
+      "es": {
+        "title": "Construir equipos humano-agente efectivos (beta)",
+        "summary": "Principios organizativos para pasar del uso individual de asistentes a equipos con agentes coordinados y normas claras.",
+        "duration": "5 lecciones · 45 min · 1 cuestionario.",
+        "prerequisites": "Experiencia básica usando asistentes de IA en trabajo en equipo.",
+        "access": "Acceso gratuito en Claude Academy; inicio de sesión gratuito para guardar avance.",
+        "credential": "Insignia de finalización gratuita al aprobar el cuestionario.",
+        "cost_note": "Curso gratuito; las integraciones en entornos de equipo pueden requerir planes propios de trabajo.",
+        "outcomes": [
+          "Distinguir asistentes individuales de agentes de equipo",
+          "Definir roles, límites y normas de supervisión",
+          "Evaluar entregas compartidas entre personas y agentes"
+        ],
+        "practice": "Propuesta del observatorio: diseña un flujo de equipo indicando qué tareas delegas, qué evidencia debe entregar el agente y quién aprueba el cierre."
+      },
+      "en": {
+        "title": "Building effective human-agent teams (beta)",
+        "summary": "Organisational principles for moving from single-user prompting to governed human-agent team workflows.",
+        "duration": "5 lessons · 45 min · 1 quiz.",
+        "prerequisites": "Basic experience using AI assistants in team workflows.",
+        "access": "Free access on Claude Academy; free sign-in to save progress.",
+        "credential": "Free completion badge upon passing the quiz.",
+        "cost_note": "Free course; team-workspace integrations may require separate organisational plans.",
+        "outcomes": [
+          "Distinguish single-user chatbots from team agents",
+          "Define roles, boundaries and oversight norms",
+          "Review shared deliverables across people and agents"
+        ],
+        "practice": "Observatory proposal: map a team workflow specifying delegated tasks, required agent evidence and human approval checkpoints."
+      }
+    },
+    {
+      "id": "openai-ai-foundations",
+      "provider": "OpenAI · OpenAI Academy",
+      "source_url": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+      "evidence_urls": [
+        "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
+        "https://academy.openai.com/pages/courses"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "start",
+        "work"
+      ],
+      "es": {
+        "title": "AI Foundations",
+        "summary": "Fundamentos de IA y modelos de lenguaje: formulación de instrucciones claras, aporte de contexto, revisión de salidas y uso responsable.",
+        "duration": "A tu ritmo; 5 módulos (duración exacta no publicada en la ficha pública).",
+        "prerequisites": "Sin requisitos técnicos; orientado a personas que se inician en IA.",
+        "access": "Acceso gratuito en OpenAI Academy iniciando sesión con una cuenta gratuita de ChatGPT.",
+        "credential": "Insignia oficial de OpenAI Academy emitida vía Accredible al superar la evaluación del curso (no equivale a certificación profesional acreditada).",
+        "cost_note": "Curso e insignia gratuitos con cuenta estándar de ChatGPT; no requiere plan de pago.",
+        "outcomes": [
+          "Comprender fundamentos de modelos de lenguaje",
+          "Estructurar instrucciones y contexto útil",
+          "Revisar respuestas y aplicar criterios de uso responsable"
+        ],
+        "practice": "Propuesta del observatorio: redacta una instrucción con contexto verificable para una tarea real y documenta qué errores corregiste en la revisión."
+      },
+      "en": {
+        "title": "AI Foundations",
+        "summary": "Fundamentals of AI and large language models: writing clear prompts, adding useful context, reviewing outputs and responsible everyday use.",
+        "duration": "Self-paced; 5 modules (exact duration not stated on the public listing).",
+        "prerequisites": "No technical prerequisites; designed for people new to AI.",
+        "access": "Free access on OpenAI Academy using a free ChatGPT account.",
+        "credential": "Official OpenAI Academy badge issued through Accredible after passing the course assessment (recognition of completion, not a formal professional certification).",
+        "cost_note": "Course and badge are free with a standard ChatGPT account; no paid workspace required.",
+        "outcomes": [
+          "Understand large language model fundamentals",
+          "Structure clear prompts and useful context",
+          "Review outputs and apply responsible use"
+        ],
+        "practice": "Observatory proposal: write a context-grounded prompt for a real task and record which errors you corrected during human review."
+      }
+    },
+    {
+      "id": "openai-applied-ai-foundations",
+      "provider": "OpenAI · OpenAI Academy",
+      "source_url": "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv",
+      "evidence_urls": [
+        "https://academy.openai.com/public/courses/applied-ai-foundations-szsmv",
+        "https://academy.openai.com/pages/courses"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "intermediate",
+      "routes": [
+        "work"
+      ],
+      "es": {
+        "title": "Applied AI Foundations",
+        "summary": "Conversión de tareas recurrentes en flujos repetibles paso a paso con selección de capacidades y puntos de control humano.",
+        "duration": "A tu ritmo; 5 módulos (duración exacta no publicada en la ficha pública).",
+        "prerequisites": "Experiencia previa básica usando herramientas de IA generativa.",
+        "access": "Acceso gratuito en OpenAI Academy con cuenta gratuita de ChatGPT.",
+        "credential": "Insignia oficial emitida vía Accredible al aprobar la evaluación.",
+        "cost_note": "Curso gratuito; algunas funciones avanzadas mostradas pueden variar según el plan de ChatGPT.",
+        "outcomes": [
+          "Descomponer procesos laborales en pasos verificables",
+          "Elegir capacidades y modelos de razonamiento adecuados",
+          "Diseñar puntos obligatorios de revisión humana"
+        ],
+        "practice": "Propuesta del observatorio: transforma una tarea semanal repetitiva en un procedimiento de cuatro pasos con entradas, salidas y control de calidad."
+      },
+      "en": {
+        "title": "Applied AI Foundations",
+        "summary": "Turning recurring tasks into repeatable step-by-step workflows with capability selection and human review checkpoints.",
+        "duration": "Self-paced; 5 modules (exact duration not stated on the public listing).",
+        "prerequisites": "Some prior experience using generative AI tools.",
+        "access": "Free access on OpenAI Academy with a free ChatGPT account.",
+        "credential": "Official badge issued through Accredible after passing the assessment.",
+        "cost_note": "Free course; some advanced capabilities shown may vary by ChatGPT tier.",
+        "outcomes": [
+          "Break workplace processes into verifiable steps",
+          "Select suitable capabilities and reasoning models",
+          "Design mandatory human review checkpoints"
+        ],
+        "practice": "Observatory proposal: convert a recurring weekly task into a four-step procedure with explicit inputs, outputs and quality checks."
+      }
+    },
+    {
+      "id": "openai-agents-and-workflows",
+      "provider": "OpenAI · OpenAI Academy",
+      "source_url": "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc",
+      "evidence_urls": [
+        "https://academy.openai.com/public/courses/agents-and-workflows-y0qoc",
+        "https://academy.openai.com/pages/courses"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "intermediate",
+      "routes": [
+        "work",
+        "build"
+      ],
+      "es": {
+        "title": "Agents and Workflows",
+        "summary": "Dirección de agentes mediante trabajo estructurado: definición de salidas, límites operativos, revisión de borradores y mejora continua.",
+        "duration": "A tu ritmo; 6 módulos (duración exacta no publicada en la ficha pública).",
+        "prerequisites": "Familiaridad previa con flujos de trabajo asistidos por IA.",
+        "access": "Acceso gratuito en OpenAI Academy iniciando sesión con cuenta de ChatGPT.",
+        "credential": "Insignia oficial vía Accredible tras aprobar la evaluación del curso.",
+        "cost_note": "Formación gratuita; algunas funciones de trabajo empresarial dependen del plan del usuario.",
+        "outcomes": [
+          "Asignar encargos estructurados con límites claros",
+          "Evaluar borradores generados por agentes",
+          "Documentar y reutilizar flujos aprobados"
+        ],
+        "practice": "Propuesta del observatorio: define un encargo para un agente indicando tres reglas que no puede violar y valida el resultado contra una lista de chequeo."
+      },
+      "en": {
+        "title": "Agents and Workflows",
+        "summary": "Directing agents through structured work: defining outputs, setting operational boundaries, reviewing drafts and reusing validated workflows.",
+        "duration": "Self-paced; 6 modules (exact duration not stated on the public listing).",
+        "prerequisites": "Comfort with AI-assisted workflows.",
+        "access": "Free access on OpenAI Academy by signing in with a ChatGPT account.",
+        "credential": "Official badge via Accredible after passing the course assessment.",
+        "cost_note": "Free learning; certain enterprise workspace features depend on user plan.",
+        "outcomes": [
+          "Assign structured work with clear boundaries",
+          "Review agent-generated drafts critically",
+          "Document and reuse validated workflows"
+        ],
+        "practice": "Observatory proposal: specify an agent task with three strict boundaries and check the resulting draft against a written verification list."
+      }
+    },
+    {
+      "id": "openai-ai-for-educators",
+      "provider": "OpenAI · OpenAI Academy",
+      "source_url": "https://academy.openai.com/public/courses/ai-for-educators-lc8j1",
+      "evidence_urls": [
+        "https://academy.openai.com/public/courses/ai-for-educators-lc8j1",
+        "https://academy.openai.com/pages/courses"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "teach"
+      ],
+      "es": {
+        "title": "AI for Educators",
+        "summary": "Diseño de planes de clase, actividades y evaluaciones alineadas a objetivos de aprendizaje manteniendo el juicio docente.",
+        "duration": "A tu ritmo; 4 módulos (duración exacta no publicada en la ficha pública).",
+        "prerequisites": "Sin requisitos técnicos; dirigido a profesorado.",
+        "access": "Acceso gratuito en OpenAI Academy con cuenta gratuita de ChatGPT.",
+        "credential": "Insignia oficial vía Accredible tras completar la evaluación.",
+        "cost_note": "Curso gratuito para docentes; funciones avanzadas de las herramientas sugeridas dependen del plan del usuario.",
+        "outcomes": [
+          "Planificar sesiones alineadas a objetivos",
+          "Crear y revisar actividades y rúbricas",
+          "Filtrar qué contenidos pertenecen a la enseñanza"
+        ],
+        "practice": "Propuesta del observatorio: prepara el esquema de una sesión con tu propio material y verifica manualmente la exactitud disciplinar y pedagógica."
+      },
+      "en": {
+        "title": "AI for Educators",
+        "summary": "Designing lesson plans, activities and assessments aligned with learning objectives while preserving educator judgement.",
+        "duration": "Self-paced; 4 modules (exact duration not stated on the public listing).",
+        "prerequisites": "No technical prerequisites; aimed at educators.",
+        "access": "Free access on OpenAI Academy with a free ChatGPT account.",
+        "credential": "Official badge via Accredible upon passing the assessment.",
+        "cost_note": "Free course for educators; advanced features in suggested tools depend on the user's plan.",
+        "outcomes": [
+          "Plan sessions aligned with learning objectives",
+          "Create and review activities and assessments",
+          "Decide what belongs in teaching practice"
+        ],
+        "practice": "Observatory proposal: draft a session plan using your own materials and manually verify disciplinary accuracy and pedagogical fit."
+      }
+    },
+    {
+      "id": "google-llms-intro",
+      "provider": "Google Skills",
+      "source_url": "https://www.skills.google/course_templates/539",
+      "evidence_urls": [
+        "https://www.skills.google/course_templates/539",
+        "https://ai.google/learn-ai-skills/"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "start",
+        "build"
+      ],
+      "es": {
+        "title": "Introduction to Large Language Models",
+        "summary": "Introducción a los grandes modelos de lenguaje (LLM), casos de uso y técnicas básicas de ajuste de instrucciones.",
+        "duration": "Microcurso a tu ritmo (duración exacta sujeta a la ficha de Google Skills).",
+        "prerequisites": "Nivel introductorio; útil haber cursado Introducción a la IA generativa.",
+        "access": "Cuenta gratuita en Google Skills; listado sin cargo en Google AI Skills.",
+        "credential": "Insignia digital de finalización en Google Skills.",
+        "cost_note": "Curso listado sin cargo («No charge») en Google AI Skills; servicios cloud adicionales tienen sus propios términos.",
+        "outcomes": [
+          "Explicar qué es un modelo de lenguaje grande",
+          "Identificar casos de uso y límites de LLM",
+          "Aplicar ajuste básico de instrucciones (prompt tuning)"
+        ],
+        "practice": "Propuesta del observatorio: compara dos formulaciones de una misma pregunta técnica y registra cómo cambia la precisión de la respuesta."
+      },
+      "en": {
+        "title": "Introduction to Large Language Models",
+        "summary": "Introduction to large language models (LLMs), use cases and prompt tuning techniques to improve outputs.",
+        "duration": "Self-paced microcourse (exact length shown on the Google Skills listing).",
+        "prerequisites": "Introductory level; Introduction to Generative AI is helpful.",
+        "access": "Free Google Skills account; listed at no charge on Google AI Skills.",
+        "credential": "Google Skills completion badge.",
+        "cost_note": "Listed at no charge on Google AI Skills; additional cloud services follow their own terms.",
+        "outcomes": [
+          "Explain what a large language model is",
+          "Identify LLM use cases and boundaries",
+          "Apply foundational prompt tuning techniques"
+        ],
+        "practice": "Observatory proposal: compare two prompt formulations for a single technical question and log how output accuracy changes."
+      }
+    },
+    {
+      "id": "google-responsible-ai",
+      "provider": "Google Skills",
+      "source_url": "https://www.skills.google/paths/183/course_templates/541",
+      "evidence_urls": [
+        "https://www.skills.google/paths/183/course_templates/541",
+        "https://ai.google/learn-ai-skills/"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "en",
+      "cost": "free",
+      "level": "beginner",
+      "routes": [
+        "start",
+        "work"
+      ],
+      "es": {
+        "title": "Introduction to Responsible AI",
+        "summary": "Principios y prácticas para diseñar, evaluar y aplicar sistemas de inteligencia artificial con responsabilidad y mitigación de riesgos.",
+        "duration": "Microcurso introductorio a tu ritmo (según ficha en Google Skills).",
+        "prerequisites": "Sin requisitos previos.",
+        "access": "Acceso con cuenta gratuita en Google Skills; listado sin cargo en Google AI Skills.",
+        "credential": "Insignia digital de finalización en Google Skills.",
+        "cost_note": "Curso listado sin cargo («No charge») en Google AI Skills; servicios cloud adicionales tienen sus propios términos.",
+        "outcomes": [
+          "Comprender por qué la gobernanza ética es necesaria",
+          "Reconocer riesgos de sesgo, privacidad y equidad",
+          "Traducir principios responsables a decisiones de proyecto"
+        ],
+        "practice": "Propuesta del observatorio: toma una iniciativa de IA de tu organización y evalúa tres riesgos éticos o de privacidad antes de desplegarla."
+      },
+      "en": {
+        "title": "Introduction to Responsible AI",
+        "summary": "Principles and practices for designing, evaluating and applying artificial intelligence systems responsibly.",
+        "duration": "Self-paced introductory microcourse (per Google Skills listing).",
+        "prerequisites": "No prerequisites.",
+        "access": "Free Google Skills account; listed at no charge on Google AI Skills.",
+        "credential": "Google Skills completion badge.",
+        "cost_note": "Listed at no charge on Google AI Skills; additional cloud services follow their own terms.",
+        "outcomes": [
+          "Understand why ethical AI governance matters",
+          "Recognise bias, privacy and fairness risks",
+          "Translate responsible principles into project decisions"
+        ],
+        "practice": "Observatory proposal: pick one AI initiative in your organisation and evaluate three ethical or privacy risks before deployment."
+      }
     }
   ],
-  "editorial_reviewed_date": "2026-11-24"
+  "editorial_reviewed_date": "2026-12-06"
 }

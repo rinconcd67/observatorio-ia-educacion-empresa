@@ -9,9 +9,24 @@ const base='https://rinconcd67.github.io/observatorio-ia-educacion-empresa/';
 const catalogue=JSON.parse(await readFile(join(root,'data/processed/skills.json'),'utf8'));
 async function pages(dir){const out=[];for(const entry of await readdir(dir,{withFileTypes:true})){const p=join(dir,entry.name);if(entry.isDirectory())out.push(...await pages(p));else if(entry.name==='index.html')out.push(p);}return out;}
 const routeIds=activeSkillsRoutes(catalogue).map(([id])=>id);
-test('Skills public catalogue retains university learning and the explicitly approved Google links',()=>{
- assert.deepEqual(catalogue.items.map(x=>x.id),['elements-ai-intro','google-generative-ai','google-machine-learning','google-ai-educator-series']);
- assert.deepEqual(routeIds,['start','teach','build']);
+test('Skills public catalogue retains university learning and the explicitly approved open academies',()=>{
+ assert.deepEqual(catalogue.items.map(x=>x.id),[
+  'elements-ai-intro',
+  'google-generative-ai',
+  'google-machine-learning',
+  'google-ai-educator-series',
+  'anthropic-ai-fluency-foundations',
+  'anthropic-ai-fluency-educators',
+  'anthropic-ai-fluency-students',
+  'anthropic-human-agent-teams',
+  'openai-ai-foundations',
+  'openai-applied-ai-foundations',
+  'openai-agents-and-workflows',
+  'openai-ai-for-educators',
+  'google-llms-intro',
+  'google-responsible-ai',
+ ]);
+ assert.deepEqual(routeIds,['start','teach','work','build']);
  assert.equal(catalogue.items[0].language,'es');
  assert.equal(catalogue.items[0].cost,'free');
  assert.match(catalogue.items[0].provider,/Helsinki/);
@@ -72,14 +87,12 @@ test('Skills routes disappear when their final course is removed',()=>{
  expanded.items.pop();
  assert.deepEqual(activeSkillsRoutes(expanded).map(([id])=>id),['start']);
 });
-test('Skills landing displays only available routes, languages and costs',async()=>{
- for(const [prefix,singular] of [['skills','4 fichas verificadas'],['en/skills','4 verified records']]){
+test('Skills landing displays all active routes, languages and available cost filters',async()=>{
+ for(const [prefix,countLabel] of [['skills','14 fichas verificadas'],['en/skills','14 verified records']]){
   const html=await readFile(join(root,'_site',prefix,'index.html'),'utf8');
-  assert.ok(html.includes(singular));
-  assert.ok(!html.includes('Cuatro rutas')&&!html.includes('Four routes'));
+  assert.ok(html.includes(countLabel));
   assert.ok(html.includes('<option value="en">'));
   assert.ok(!html.includes('<option value="paid">'));
-  assert.ok(!html.includes('<option value="work">'));
-  for(const id of ['start','teach','build']) assert.ok(html.includes(`<option value="${id}">`));
+  for(const id of ['start','teach','work','build']) assert.ok(html.includes(`<option value="${id}">`));
  }
 });
