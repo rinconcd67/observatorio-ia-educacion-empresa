@@ -177,6 +177,86 @@ export function renderNewsletterEmailHtml(edition, lang = 'es') {
 `;
 }
 
+export function renderNewsletterBilingualMarkdown(edition) {
+  const esPart = renderNewsletterMarkdown(edition, 'es').trim();
+  const enPart = renderNewsletterMarkdown(edition, 'en').trim();
+  return [
+    `# Pulso Semanal / Weekly Pulse · Observatorio Global de IA (${edition.edition_date})`,
+    '',
+    `Edición bilingüe (Español / English) · Web ES: ${BASE_URL}boletin/ · Web EN: ${BASE_URL}en/newsletter/`,
+    '',
+    '---',
+    '',
+    esPart,
+    '',
+    '---',
+    '',
+    enPart,
+    '',
+  ].join('\n');
+}
+
+export function renderNewsletterBilingualHtml(edition) {
+  const t = edition.totals;
+  return `<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulso Semanal / Weekly Pulse · Observatorio Global de IA (${esc(edition.edition_date)})</title>
+</head>
+<body style="margin:0;padding:24px 12px;background:#f4f7fd;color:#14243a;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:640px;margin:0 auto;background:#ffffff;border:1px solid #d7e2f2;border-radius:14px;overflow:hidden;">
+    <tr>
+      <td style="padding:28px 32px;background:#14243a;color:#ffffff;">
+        <p style="margin:0 0 8px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#93c5fd;">PULSO SEMANAL / WEEKLY PULSE · OBSERVATORIO GLOBAL DE IA</p>
+        <h1 style="margin:0 0 8px;font-size:24px;line-height:1.25;">Evidencia abierta en IA · Educación, empresa y competencias</h1>
+        <p style="margin:0;font-size:13px;color:#cbd5e1;">Edición bilingüe · ${esc(edition.edition_date)} · <a href="${BASE_URL}boletin/" style="color:#93c5fd;">Leer en español</a> · <a href="${BASE_URL}en/newsletter/" style="color:#93c5fd;">Read in English</a></p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:26px 32px;">
+        <p style="margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;">ESPAÑOL</p>
+        <h2 style="margin:0 0 12px;font-size:18px;color:#14243a;">1. Señales de evidencia abierta</h2>
+        <ul style="margin:0 0 18px;padding-left:18px;">
+          <li style="margin-bottom:6px;"><strong>Cobertura global:</strong> ${t.countries} países y economías · ${t.observations} observaciones (${t.active_sources}/${t.healthy_sources} fuentes activas, corte ${esc(edition.snapshot_cut_off)}).</li>
+          <li style="margin-bottom:6px;"><strong>Biblioteca y Skills:</strong> ${t.library_items} obras curadas · ${t.skills_items} cursos gratuitos verificados.</li>
+        </ul>
+        <h3 style="margin:0 0 8px;font-size:15px;color:#14243a;">Titulares oficiales</h3>
+        <ul style="margin:0 0 18px;padding-left:18px;">
+          ${edition.news.map((n) => `<li style="margin-bottom:6px;"><strong>${esc(n.source)}</strong> (${esc(n.published_at)}): <a href="${esc(n.url)}" style="color:#1d4ed8;">${esc(n.title)}</a></li>`).join('\n          ')}
+        </ul>
+        <h3 style="margin:0 0 8px;font-size:15px;color:#14243a;">Novedades en Biblioteca y Skills</h3>
+        <ul style="margin:0 0 24px;padding-left:18px;">
+          ${edition.library_highlights.map((item) => `<li style="margin-bottom:6px;"><strong>${esc(item.organization)}</strong> (${esc(item.year ?? 's. f.')}): <a href="${BASE_URL}biblioteca/${esc(item.id)}/" style="color:#1d4ed8;">${esc(item.es.title)}</a></li>`).join('\n          ')}
+          ${edition.featured_skills.map((s) => `<li style="margin-bottom:6px;"><strong>${esc(s.provider)}</strong>: <a href="${BASE_URL}skills/${esc(s.id)}/" style="color:#1d4ed8;">${esc(s.es.title)}</a></li>`).join('\n          ')}
+        </ul>
+
+        <hr style="border:0;border-top:1px solid #d7e2f2;margin:24px 0;">
+
+        <p style="margin:0 0 10px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1d4ed8;">ENGLISH</p>
+        <h2 style="margin:0 0 12px;font-size:18px;color:#14243a;">1. Open evidence signals</h2>
+        <ul style="margin:0 0 18px;padding-left:18px;">
+          <li style="margin-bottom:6px;"><strong>Global coverage:</strong> ${t.countries} countries &amp; economies · ${t.observations} observations (${t.active_sources}/${t.healthy_sources} active sources, cut-off ${esc(edition.snapshot_cut_off)}).</li>
+          <li style="margin-bottom:6px;"><strong>Library &amp; Skills:</strong> ${t.library_items} curated works · ${t.skills_items} verified free courses.</li>
+        </ul>
+        <h3 style="margin:0 0 8px;font-size:15px;color:#14243a;">Recent library additions &amp; free courses</h3>
+        <ul style="margin:0 0 22px;padding-left:18px;">
+          ${edition.library_highlights.map((item) => `<li style="margin-bottom:6px;"><strong>${esc(item.organization)}</strong> (${esc(item.year ?? 'n.d.')}): <a href="${BASE_URL}en/library/${esc(item.id)}/" style="color:#1d4ed8;">${esc(item.en.title)}</a></li>`).join('\n          ')}
+          ${edition.featured_skills.map((s) => `<li style="margin-bottom:6px;"><strong>${esc(s.provider)}</strong>: <a href="${BASE_URL}en/skills/${esc(s.id)}/" style="color:#1d4ed8;">${esc(s.en.title)}</a></li>`).join('\n          ')}
+        </ul>
+
+        <p style="margin:20px 0 0;padding-top:16px;border-top:1px solid #d7e2f2;font-size:12px;color:#52637a;">
+          RSS ES: <a href="${BASE_URL}boletin/feed.xml" style="color:#1d4ed8;">feed.xml</a> · RSS EN: <a href="${BASE_URL}en/newsletter/feed.xml" style="color:#1d4ed8;">feed.xml</a> · Sin cookies ni seguimiento / Cookie-free &amp; open evidence.
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
+`;
+}
+
 export async function generateNewsletterDrafts({ write = true, dateTag } = {}) {
   const [snapshot, news, library, skills] = await Promise.all([
     readJson('data/processed/snapshot.json'),
@@ -196,6 +276,8 @@ export async function generateNewsletterDrafts({ write = true, dateTag } = {}) {
   const enBody = renderNewsletterMarkdown(edition, 'en');
   const esHtml = renderNewsletterEmailHtml(edition, 'es');
   const enHtml = renderNewsletterEmailHtml(edition, 'en');
+  const biBody = renderNewsletterBilingualMarkdown(edition);
+  const biHtml = renderNewsletterBilingualHtml(edition);
 
   if (write) {
     await mkdir(join(root, 'reports'), { recursive: true });
@@ -204,6 +286,8 @@ export async function generateNewsletterDrafts({ write = true, dateTag } = {}) {
       writeFile(join(root, 'reports/newsletter-draft-en.md'), enBody, 'utf8'),
       writeFile(join(root, 'reports/newsletter-draft-es.html'), esHtml, 'utf8'),
       writeFile(join(root, 'reports/newsletter-draft-en.html'), enHtml, 'utf8'),
+      writeFile(join(root, 'reports/newsletter-draft-bilingual.md'), biBody, 'utf8'),
+      writeFile(join(root, 'reports/newsletter-draft-bilingual.html'), biHtml, 'utf8'),
       writeFile(join(root, 'data/processed/newsletter.json'), JSON.stringify(edition, null, 2) + '\n', 'utf8'),
     ]);
   }
@@ -213,6 +297,8 @@ export async function generateNewsletterDrafts({ write = true, dateTag } = {}) {
     enPath: 'reports/newsletter-draft-en.md',
     esHtmlPath: 'reports/newsletter-draft-es.html',
     enHtmlPath: 'reports/newsletter-draft-en.html',
+    bilingualPath: 'reports/newsletter-draft-bilingual.md',
+    bilingualHtmlPath: 'reports/newsletter-draft-bilingual.html',
     jsonPath: 'data/processed/newsletter.json',
     newsCount: edition.news.length,
     skillsCount: edition.featured_skills.length,
@@ -229,6 +315,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     enPath: result.enPath,
     esHtmlPath: result.esHtmlPath,
     enHtmlPath: result.enHtmlPath,
+    bilingualPath: result.bilingualPath,
+    bilingualHtmlPath: result.bilingualHtmlPath,
     jsonPath: result.jsonPath,
     newsCount: result.newsCount,
     skillsCount: result.skillsCount,

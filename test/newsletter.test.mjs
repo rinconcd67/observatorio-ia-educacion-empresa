@@ -54,7 +54,7 @@ test("renderRssFeed genera XML RSS 2.0 valido con enlaces canonicos", async () =
   assert.match(xmlEn, /en\/newsletter\/feed\.xml/);
 });
 
-test("generateNewsletterDrafts genera borradores Markdown, HTML y JSON", async () => {
+test("generateNewsletterDrafts genera borradores Markdown, HTML, bilingue y JSON", async () => {
   const result = await generateNewsletterDrafts({ write: true });
   assert.ok(result.dateTag);
   assert.ok(result.newsCount > 0);
@@ -64,6 +64,8 @@ test("generateNewsletterDrafts genera borradores Markdown, HTML y JSON", async (
     result.enPath,
     result.esHtmlPath,
     result.enHtmlPath,
+    result.bilingualPath,
+    result.bilingualHtmlPath,
     result.jsonPath,
   ]) {
     await access(join(root, rel));
@@ -71,9 +73,13 @@ test("generateNewsletterDrafts genera borradores Markdown, HTML y JSON", async (
   const esHtml = await readFile(join(root, result.esHtmlPath), "utf8");
   assert.match(esHtml, /<!DOCTYPE html>/i);
   assert.match(esHtml, /Claude Code 101/);
+  const biHtml = await readFile(join(root, result.bilingualHtmlPath), "utf8");
+  assert.match(biHtml, /ESPAÑOL/);
+  assert.match(biHtml, /ENGLISH/);
+  assert.match(biHtml, /Claude Code 101/);
 });
 
-test("paquete _site publica ediciones web y feeds RSS bilingues sin PII", async () => {
+test("paquete _site publica ediciones web, feeds RSS bilingues y enlace Buttondown sin PII", async () => {
   const required = [
     "_site/boletin/index.html",
     "_site/en/newsletter/index.html",
@@ -90,6 +96,7 @@ test("paquete _site publica ediciones web y feeds RSS bilingues sin PII", async 
   assert.match(esPage, /hreflang="en"/);
   assert.match(esPage, /href="feed\.xml"/);
   assert.match(esPage, /boletin\/feed\.xml/);
+  assert.match(esPage, /https:\/\/buttondown\.com\/rinconcd67/);
   assert.match(esPage, /Claude Code 101/);
   assert.doesNotMatch(esPage, /@gmail\.com|@hotmail\.com|subscribers_list/i);
 

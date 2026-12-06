@@ -31,5 +31,7 @@ jobs:
             reports/newsletter-draft-en.md
             reports/newsletter-draft-es.html
             reports/newsletter-draft-en.html
+            reports/newsletter-draft-bilingual.md
+            reports/newsletter-draft-bilingual.html
             data/processed/newsletter.json
           retention-days: 30

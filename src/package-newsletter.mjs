@@ -194,10 +194,15 @@ export async function packageNewsletter({ root, base, save }) {
   const box = document.getElementById('pulse-email-status');
   const cfg = window.OBSERVATORY_NEWSLETTER_CONFIG || {};
   const ok = cfg.enabled === true && typeof cfg.endpoint === 'string' && cfg.endpoint.startsWith('https://');
+  const publicPage = typeof cfg.publicPage === 'string' && cfg.publicPage.startsWith('https://') ? cfg.publicPage : '';
   if (box) {
-    box.innerHTML = ok
-      ? '<p>' + ${JSON.stringify(es ? 'El envío semanal por correo está activo desde la portada del Observatorio.' : 'Weekly email sign-up is active on the Observatory homepage.')} + ' <a href="${rel(pagePath, homeRoot)}#newsletter">' + ${JSON.stringify(es ? 'Ir al formulario de suscripción' : 'Go to sign-up form')} + ' →</a></p>'
-      : '<p>' + ${JSON.stringify(es ? 'El envío automatizado por correo se activa al conectar un endpoint HTTPS externo (Buttondown, Brevo o Cloudflare Worker) en newsletter-config.js. Mientras tanto, esta edición web y el feed RSS 2.0 se actualizan con cada compilación semanal.' : 'Automated email delivery activates once an external HTTPS provider endpoint (Buttondown, Brevo or Cloudflare Worker) is configured in newsletter-config.js. Meanwhile, this web edition and the RSS 2.0 feed update on every weekly build.')} + '</p>';
+    if (ok) {
+      box.innerHTML = '<p>' + ${JSON.stringify(es ? 'El envío semanal por correo está activo desde la portada del Observatorio.' : 'Weekly email sign-up is active on the Observatory homepage.')} + ' <a href="${rel(pagePath, homeRoot)}#newsletter">' + ${JSON.stringify(es ? 'Ir al formulario de suscripción' : 'Go to sign-up form')} + ' →</a></p>';
+    } else if (publicPage) {
+      box.innerHTML = '<p>' + ${JSON.stringify(es ? 'La suscripción gratuita por correo se gestiona en la página oficial de Buttondown del Observatorio (envío bilingüe semanal con doble confirmación por correo y baja en un clic; nunca guardamos correos en GitHub).' : 'Free weekly email sign-up is hosted on the Observatory official Buttondown page (bilingual weekly digest with double opt-in and one-click unsubscribe; emails are never stored on GitHub).')} + '</p><p class="pulse-actions" style="margin-top:12px;"><a class="pulse-btn" href="' + publicPage + '" target="_blank" rel="noopener noreferrer">' + ${JSON.stringify(es ? 'Suscribirme por correo (Buttondown) ↗' : 'Subscribe by email (Buttondown) ↗')} + '</a></p>';
+    } else {
+      box.innerHTML = '<p>' + ${JSON.stringify(es ? 'El envío automatizado por correo se activa al conectar un endpoint HTTPS externo (Buttondown, Brevo o Cloudflare Worker) en newsletter-config.js. Mientras tanto, esta edición web y el feed RSS 2.0 se actualizan con cada compilación semanal.' : 'Automated email delivery activates once an external HTTPS provider endpoint (Buttondown, Brevo or Cloudflare Worker) is configured in newsletter-config.js. Meanwhile, this web edition and the RSS 2.0 feed update on every weekly build.')} + '</p>';
+    }
   }
 })();
 </script>`;

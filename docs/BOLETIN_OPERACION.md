@@ -1,43 +1,30 @@
-# Operación del boletín semanal (Web + RSS + envío por correo)
+# Operación del boletín semanal (Buttondown gratuito + Web + RSS)
 
-El Observatorio publica automáticamente la edición semanal en formato web, HTML listo para correo, Markdown y feed RSS 2.0, **sin almacenar direcciones de correo ni datos personales en GitHub**.
+El Observatorio opera con un flujo semanal gratuito (`$0/mes`) que publica la edición web bilingüe y los feeds RSS 2.0 automáticamente, mientras gestiona altas y envíos por correo en **Buttondown** (`https://buttondown.com/rinconcd67`), **sin almacenar direcciones de correo ni datos personales en GitHub**.
 
-## 1. Qué ya opera en vivo
+## 1. Qué opera en vivo
 
+- **Página pública de suscripción (Double Opt-In activo):**
+  - `https://buttondown.com/rinconcd67`
 - **Ediciones web en español e inglés:**
   - `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/boletin/`
   - `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/en/newsletter/`
 - **Feeds RSS 2.0 en vivo:**
   - `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/boletin/feed.xml`
   - `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/en/newsletter/feed.xml`
-- **Datos estructurados y plantillas semanales:**
-  - `data/processed/newsletter.json` (y `_site/data/newsletter.json`)
-  - `reports/newsletter-draft-es.md` y `reports/newsletter-draft-es.html`
-  - `reports/newsletter-draft-en.md` y `reports/newsletter-draft-en.html`
-- **Generación programada (`.github/workflows/weekly-newsletter.yml`):** todos los lunes (`15 10 * * 1` UTC) genera los borradores ES/EN en Markdown, HTML y JSON y los publica como artefacto de revisión humana (`weekly-newsletter-drafts`).
+- **Borradores semanales listos para envío bilingüe o por idioma:**
+  - `reports/newsletter-draft-bilingual.html` y `reports/newsletter-draft-bilingual.md` (edición única ES+EN recomendada para el plan gratuito de Buttondown)
+  - `reports/newsletter-draft-es.{md,html}` y `reports/newsletter-draft-en.{md,html}`
+  - `data/processed/newsletter.json`
 
-## 2. Cómo activar el envío automático por correo (sin correos en GitHub)
+## 2. Flujo semanal operativo ($0/mes en Buttondown)
 
-### Opción recomendada sin servidor propio: Buttondown (RSS-to-Email + API)
-1. Crear cuenta en [Buttondown](https://buttondown.com/) y activar **Double Opt-In** (doble confirmación obligatoria) y baja en un clic.
-2. En **Automation / RSS-to-Email**, conectar uno o ambos feeds RSS del Observatorio:
-   - Español: `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/boletin/feed.xml`
-   - Inglés: `https://rinconcd67.github.io/observatorio-ia-educacion-empresa/en/newsletter/feed.xml`
-3. Para activar el formulario del portal (`#newsletter-form`) sin exponer llaves privadas en GitHub Pages:
-   - Desplegar un Cloudflare Worker proxy o formulario directo autorizado con CORS hacia tu endpoint HTTPS público de suscripción (que únicamente reenvía `{ email, interest, locale, consent: true }` con tu token en secreto de entorno del Worker, nunca en el repositorio).
-   - Editar [`src/public/assets/newsletter-config.js`](../src/public/assets/newsletter-config.js) cambiando:
-     ```js
-     window.OBSERVATORY_NEWSLETTER_CONFIG = Object.freeze({
-       enabled: true,
-       provider: 'buttondown-worker',
-       endpoint: 'https://tu-worker.ejemplo.workers.dev/subscribe',
-       doubleOptIn: true,
-     });
-     ```
+1. Cada lunes (`.github/workflows/weekly-newsletter.yml` a las `10:15 UTC` o manualmente con `npm run newsletter:draft`), el sistema genera `reports/newsletter-draft-bilingual.html` y `reports/newsletter-draft-bilingual.md` junto con las versiones separadas ES/EN.
+2. El editor revisa el borrador en pantalla (`Human Approval Gate`), entra a `https://buttondown.com/emails`, pega el contenido de `reports/newsletter-draft-bilingual.html` (o `.md`) y envía la edición única bilingüe a la lista.
+3. Las altas se realizan directamente en `https://buttondown.com/rinconcd67` (enlazado desde la portada del Observatorio y `/boletin/`) con **doble confirmación por correo** y **baja en un clic**.
 
-### Alternativa: Brevo (Sendinblue) o Cloudflare Worker
-- Con **Brevo**: usar su campaña semanal importando el HTML de `reports/newsletter-draft-es.html` / `reports/newsletter-draft-en.html` (generado con estilos en línea listos para cliente de correo) y un Cloudflare Worker para `POST /subscribe` hacia la API de contactos de Brevo con DOI (`doubleOptInRedirectUrl`).
-- Requisito invariable (`docs/PRIVACIDAD.md` y `test/impact-events.test.mjs`):
-  - El endpoint debe usar `https://` sin credenciales embebidas.
-  - `doubleOptIn` debe permanecer en `true`.
-  - Nunca guardar listas de suscriptores ni secretos API dentro de este repositorio.
+## 3. Escalado futuro (cuando haya patrocinio o presupuesto)
+
+- **Opción Buttondown Basic ($9/mes) o Standard ($29/mes):** habilita **RSS-to-Email** directo conectando `.../boletin/feed.xml` y `.../en/newsletter/feed.xml`, y **Tags** (`es` / `en` / `interest`).
+- **Opción proxy HTTPS (Cloudflare Worker):** permite activar `enabled: true` y `endpoint: 'https://...'` en [`src/public/assets/newsletter-config.js`](../src/public/assets/newsletter-config.js) manteniendo las llaves API fuera de GitHub.
+- Requisito invariable (`docs/PRIVACIDAD.md` y `test/impact-events.test.mjs`): `doubleOptIn` debe permanecer en `true` y nunca se guardan listas de suscriptores ni secretos en este repositorio.
