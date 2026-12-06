@@ -104,11 +104,14 @@ footer { padding: 28px max(24px, calc((100vw - 1280px) / 2)); background: #fff; 
 .skip { position: absolute; left: 20px; top: -100px; padding: 12px; background: #fff; z-index: 100; }
 .skip:focus { top: 10px; }
 #empty { padding: 50px 0; }
-.arrivals { padding: 40px max(24px, calc((100vw - 1280px) / 2)); border-top: 1px solid var(--line); }
-.arrivals-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
-.arrivals-grid > a { border-top: 2px solid #e95c4b; padding: 20px 0; text-decoration: none; color: var(--ink); }
-.arrivals-grid small, .arrivals-grid span { font-size: 13px; color: var(--muted); }
-.arrivals-grid h3 { font-size: 24px; font-weight: 650; line-height: 1.3; }
+.arrivals { padding: 40px max(24px, calc((100vw - 1280px) / 2)); background: #f8fbff; border-bottom: 1px solid var(--line); }
+.arrivals h2 { margin: 8px 0; }
+.arrivals-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 22px; }
+.arrivals-grid > a { display: flex; flex-direction: column; justify-content: space-between; border: 1px solid var(--line); border-top: 3px solid #2459e0; border-radius: 10px; background: #fff; padding: 20px; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.arrivals-grid > a:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(20, 36, 58, .08); text-decoration: none; }
+.arrivals-grid small, .arrivals-grid span { font-size: 12px; color: var(--muted); }
+.arrivals-grid span { font-weight: 700; color: var(--teal); margin-top: 8px; }
+.arrivals-grid h3 { font-size: 19px; font-weight: 650; line-height: 1.3; margin: 10px 0 8px; }
 @media (max-width: 1050px) {
   .library-hero { gap: 32px; }
   .hero-note { padding-left: 0; }
