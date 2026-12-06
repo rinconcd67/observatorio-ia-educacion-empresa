@@ -161,6 +161,9 @@ async function packageDashboard() {
   };
   const visitsConfig = await readFile(join(root, "src/public/assets/visits-config.js"), "utf8");
   const visits = await readFile(join(root, "src/public/assets/visits.js"), "utf8");
+  const impactConfig = await readFile(join(root, "src/public/assets/impact-config.js"), "utf8");
+  const impactEvents = await readFile(join(root, "src/public/assets/impact-events.js"), "utf8");
+  const newsletterConfig = await readFile(join(root, "src/public/assets/newsletter-config.js"), "utf8");
   const discoveryCore = await readFile(join(templateDirectory, "discovery-core.js"), "utf8");
   const discovery = await readFile(join(templateDirectory, "discovery.js"), "utf8");
   const discoveryCss = await readFile(join(templateDirectory, "discovery.css"), "utf8");
@@ -202,9 +205,12 @@ async function packageDashboard() {
     cepalJs,
     stanfordScholarJs,
     discoveryCore,
+    newsletterConfig,
     discovery,
     visitsConfig,
     visits,
+    impactConfig,
+    impactEvents,
   ].join("\n");
   const outputs = {};
   for (const localeName of ["es", "en"]) {

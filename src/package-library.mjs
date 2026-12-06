@@ -19,7 +19,7 @@ const script=await readFile(join(root,'src/library/library.js'),'utf8');
 const catalogue=JSON.parse(await readFile(join(root,'data/processed/library.json'),'utf8'));
 const topics=JSON.parse(await readFile(join(root,'src/content/topics.json'),'utf8'));
 for(const item of catalogue.items){if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(item.id))throw new Error('Invalid library identifier');}
-const visitsRuntime = (await readFile(join(root,'src/public/assets/visits-config.js'),'utf8')) + '\n' + (await readFile(join(root,'src/public/assets/visits.js'),'utf8'));
+const visitsRuntime = (await readFile(join(root,'src/public/assets/visits-config.js'),'utf8')) + '\n' + (await readFile(join(root,'src/public/assets/visits.js'),'utf8')) + '\n' + (await readFile(join(root,'src/public/assets/impact-config.js'),'utf8')) + '\n' + (await readFile(join(root,'src/public/assets/impact-events.js'),'utf8'));
 const pages=[];
 function shell(l,path,alternate,title,description,body,structured={}){
  const es=l==='es',other=es?'en':'es';
