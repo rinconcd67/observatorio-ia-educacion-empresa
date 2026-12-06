@@ -19,6 +19,7 @@ test('Skills public catalogue retains university learning and the explicitly app
   'anthropic-ai-fluency-educators',
   'anthropic-ai-fluency-students',
   'anthropic-human-agent-teams',
+  'anthropic-claude-code-101',
   'openai-ai-foundations',
   'openai-applied-ai-foundations',
   'openai-agents-and-workflows',
@@ -88,7 +89,7 @@ test('Skills routes disappear when their final course is removed',()=>{
  assert.deepEqual(activeSkillsRoutes(expanded).map(([id])=>id),['start']);
 });
 test('Skills landing displays all active routes, languages and available cost filters',async()=>{
- for(const [prefix,countLabel] of [['skills','14 fichas verificadas'],['en/skills','14 verified records']]){
+ for(const [prefix,countLabel] of [['skills','15 fichas verificadas'],['en/skills','15 verified records']]){
   const html=await readFile(join(root,'_site',prefix,'index.html'),'utf8');
   assert.ok(html.includes(countLabel));
   assert.ok(html.includes('<option value="en">'));

@@ -373,6 +373,53 @@
       }
     },
     {
+      "id": "anthropic-claude-code-101",
+      "provider": "Anthropic · Claude Academy",
+      "source_url": "https://academy.claude.com/es/courses/claude-code-101",
+      "evidence_urls": [
+        "https://academy.claude.com/es/courses/claude-code-101",
+        "https://academy.claude.com/es"
+      ],
+      "verified_date": "2026-12-06",
+      "language": "es",
+      "cost": "free",
+      "level": "intermediate",
+      "routes": [
+        "build",
+        "work"
+      ],
+      "es": {
+        "title": "Claude Code 101",
+        "summary": "Uso práctico del agente de codificación Claude Code en terminal, IDE y web: flujo agéntico, gestión de contexto, CLAUDE.md, subagentes, skills, MCP y hooks.",
+        "duration": "12 lecciones · 1.5 h · 1 cuestionario.",
+        "prerequisites": "Familiaridad básica con un editor de código y la línea de comandos; requiere una cuenta de Claude (Pro, Max, Ultra, Team o Enterprise) o una clave de API.",
+        "access": "Curso gratuito en Claude Academy (requiere iniciar sesión para registrar avance); la ejecución práctica de Claude Code exige plan de pago o clave de API.",
+        "credential": "Insignia de finalización gratuita tras recorrer las lecciones y aprobar el cuestionario del curso.",
+        "cost_note": "Acceso al curso e insignia gratuitos en Claude Academy; el uso práctico de Claude Code requiere suscripción Claude de pago o saldo en API.",
+        "outcomes": [
+          "Seguir el flujo Explorar → Planificar → Codificar → Confirmar",
+          "Gestionar la ventana de contexto (/compact, /clear, /context) y revisar código",
+          "Personalizar el entorno con CLAUDE.md, subagentes, skills, MCP y hooks deterministas"
+        ],
+        "practice": "Propuesta del observatorio: configura un archivo CLAUDE.md básico en un proyecto de prueba no sensible, ejecuta primero Plan Mode antes de editar código y revisa manualmente el diff final."
+      },
+      "en": {
+        "title": "Claude Code 101",
+        "summary": "Hands-on use of Claude Code across terminal, IDE and web: agentic loop, context management, CLAUDE.md, subagents, skills, MCP and hooks.",
+        "duration": "12 lessons · 1.5 hr · 1 quiz.",
+        "prerequisites": "Basic familiarity with a code editor and the command line; requires a Claude account (Pro, Max, Ultra, Team or Enterprise) or an API key.",
+        "access": "Free course on Claude Academy (free sign-in to save progress); running Claude Code locally requires a paid Claude plan or API key.",
+        "credential": "Free completion badge upon finishing the lessons and passing the course quiz.",
+        "cost_note": "Course access and completion badge are free on Claude Academy; running Claude Code in practice requires a paid Claude plan or API credits.",
+        "outcomes": [
+          "Follow the Explore → Plan → Code → Commit workflow",
+          "Manage the context window (/compact, /clear, /context) and review code",
+          "Customise workflows with CLAUDE.md, subagents, skills, MCP and deterministic hooks"
+        ],
+        "practice": "Observatory proposal: set up a starter CLAUDE.md in a non-sensitive test repo, use Plan Mode before editing files, and review the full diff manually before committing."
+      }
+    },
+    {
       "id": "openai-ai-foundations",
       "provider": "OpenAI · OpenAI Academy",
       "source_url": "https://academy.openai.com/public/courses/ai-foundations-dnq5w",
