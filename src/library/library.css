@@ -37,7 +37,7 @@ p { overflow-wrap: break-word; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 24px; background: var(--teal); color: #fff; font-weight: 700; text-decoration: none; border-radius: 9px; }
 .button:hover { background: #1844b6; color: #fff; text-decoration: none; }
 .hero-note { align-self: center; padding: 0 0 0 24px; }
-.library-illustration { display: block; width: 100%; height: auto; max-height: 280px; object-fit: contain; margin-bottom: 20px; }
+.library-illustration { display: block; width: 100%; height: auto; max-height: 280px; object-fit: cover; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 10px 24px rgba(20, 36, 58, .10); }
 .hero-note p { margin: 0 0 8px; color: var(--muted); }
 .hero-note strong { font-size: 30px; color: var(--teal); }
 .hero-note small { color: var(--muted); }
