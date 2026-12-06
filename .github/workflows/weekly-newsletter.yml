@@ -29,4 +29,7 @@ jobs:
           path: |
             reports/newsletter-draft-es.md
             reports/newsletter-draft-en.md
+            reports/newsletter-draft-es.html
+            reports/newsletter-draft-en.html
+            data/processed/newsletter.json
           retention-days: 30

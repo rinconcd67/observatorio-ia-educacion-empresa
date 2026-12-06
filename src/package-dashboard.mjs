@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import { readJson, writeText } from "./lib/io.mjs";
 import { renderPortalFallback } from "./lib/portal-fallback.mjs";
+import { buildNewsletterEdition } from "./generate-newsletter.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const templateDirectory = join(root, "src", "dashboard");
@@ -184,7 +185,9 @@ async function packageDashboard() {
     news_checked_at: news.checked_at,
     library_reviewed_date: library.reviewed_date,
   };
+  const newsletterEdition = buildNewsletterEdition({ snapshot: current, news, library, skills });
   const runtime = [
+    "window.OBSERVATORY_NEWSLETTER=" + safeJson(newsletterEdition) + ";",
     "window.OBSERVATORY_NEWS=" + safeJson(news) + ";",
     "window.OBSERVATORY_CHANGES=" + safeJson(change) + ";",
     "window.OBSERVATORY_EDITORIAL_FRESHNESS=" + safeJson(editorialFreshness) + ";",

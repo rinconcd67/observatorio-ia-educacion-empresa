@@ -1,5 +1,6 @@
 import {packageSkills} from './package-skills.mjs';
 import {packageJourney} from './package-journey.mjs';
+import {packageNewsletter} from './package-newsletter.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {join,dirname,posix} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -50,6 +51,7 @@ for(const l of ['es','en']){
 await writeFile(join(root,'_site/data/library.json'),JSON.stringify(catalogue,null,2)+'\n');
 await packageSkills({root,base,shell,save});
 await packageJourney({root,base,save});
+await packageNewsletter({root,base,save});
 const all=[{path:'',alternate:'en/',l:'es'},{path:'en/',alternate:'',l:'en'},...pages];
 const sitemap=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${all.map(p=>`<url><loc>${base+p.path}</loc><xhtml:link rel="alternate" hreflang="${p.l}" href="${base+p.path}"/><xhtml:link rel="alternate" hreflang="${p.l==='es'?'en':'es'}" href="${base+p.alternate}"/><xhtml:link rel="alternate" hreflang="x-default" href="${base+(p.l==='es'?p.path:p.alternate)}"/></url>`).join('\n')}</urlset>\n`;
 // Diagnostic controls share the same public canonicals; the primary sitemap stays intact.
