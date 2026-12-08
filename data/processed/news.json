@@ -1,6 +1,12 @@
 {
-  "checked_at": "2026-12-05T19:15:07.731Z",
+  "checked_at": "2026-12-08T00:31:51.467Z",
   "items": [
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00.000Z",
+      "source": "Google AI"
+    },
     {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -50,12 +56,6 @@
       "source": "Microsoft Research"
     },
     {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "published_at": "2026-11-30T17:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
       "title": "Can AI help build a healthier future?",
       "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future/",
       "published_at": "2026-11-17T16:52:17.000Z",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-05T19:15:07.731Z"
+      "last_successful_at": "2026-12-08T00:31:51.467Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-05T19:15:07.731Z"
+      "last_successful_at": "2026-12-08T00:31:51.467Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-05T19:15:07.731Z"
+      "last_successful_at": "2026-12-08T00:31:51.467Z"
     }
   ]
 }
