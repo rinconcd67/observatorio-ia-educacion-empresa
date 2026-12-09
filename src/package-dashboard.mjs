@@ -86,7 +86,7 @@ function structuredData(locale, version) {
   };
 }
 
-function renderLocale(shell, css, javascript, artifact, geojson, i18n, localeName, version, officialSources) {
+function renderLocale(shell, css, javascript, artifact, geojson, i18n, localeName, version, officialSources, statisticalReview) {
   const locale = i18n[localeName];
   const runtimeI18n = Object.fromEntries(
     Object.entries(i18n).map(([name, configuration]) => [name, { ...configuration, static: undefined }]),
@@ -119,12 +119,28 @@ function renderLocale(shell, css, javascript, artifact, geojson, i18n, localeNam
     .replaceAll("__PRIVACY_FILE__", locale.privacyFile)
     .replaceAll("__DATA_POLICY_FILE__", locale.dataPolicyFile)
     .replace("__STRUCTURED_DATA__", safeJson(structuredData(locale, version)))
+    .replace("__OBSERVATORY_STATISTICAL_REVIEW__", renderStatisticalReview(statisticalReview, artifact.snapshot.generatedAt, localeName))
     .replace("__OBSERVATORY_CSS__", css)
     .replace("__OBSERVATORY_DATA__", safeJson(artifact))
     .replace("__OBSERVATORY_GEOJSON__", safeJson(geojson))
     .replace("__OBSERVATORY_I18N__", safeJson(runtimeI18n))
     .replaceAll("__OBSERVATORY_LOCALE__", localeName)
     .replace("__OBSERVATORY_JS__", javascript);
+}
+
+function renderStatisticalReview(review, dataCut, localeName) {
+  if (review.snapshot_generated_at !== dataCut || !/^\d{4}-\d{2}-\d{2}$/.test(review.checked_on)) return "";
+  const checked = new Date(review.checked_on + "T12:00:00Z");
+  const cut = new Date(dataCut);
+  if (!Number.isFinite(checked.getTime()) || !Number.isFinite(cut.getTime())
+      || checked.toISOString().slice(0, 10) !== review.checked_on || checked < cut) return "";
+  const formatter = new Intl.DateTimeFormat(localeName === "en" ? "en-GB" : "es-ES", {
+    day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+  });
+  const message = localeName === "en"
+    ? `Checked on ${formatter.format(checked)}: the series checked were unchanged. Data cut-off: ${formatter.format(cut)}.`
+    : `Verificado el ${formatter.format(checked)}: las series consultadas no cambiaron. Corte de los datos: ${formatter.format(cut)}.`;
+  return `<p class="period-context" id="statistical-review">${message}</p>`;
 }
 
 async function packageDashboard() {
@@ -151,6 +167,7 @@ async function packageDashboard() {
   news.editorial_items = (await readJson(join(root, "data/processed/editorial-news.json"))).items;
   const baseline = await readJson(join(root, "data", "baselines", "published-snapshot.json"));
   const current = await readJson(join(root, "data", "processed", "snapshot.json"));
+  const statisticalReview = await readJson(join(root, "src/content/statistical-review.json"));
   const key = (r) => [r.source_id, r.metric_id, r.iso3, r.year].join("|");
   const oldRows = new Map(baseline.observations.map(r => [key(r), r.value]));
   const newRows = new Map(current.observations.map(r => [key(r), r.value]));
@@ -218,7 +235,7 @@ async function packageDashboard() {
   const outputs = {};
   for (const localeName of ["es", "en"]) {
     const outputPath = join(dashboardDirectory, i18n[localeName].output);
-    const html = renderLocale(shell, css + "\n" + discoveryCss, runtime, artifact, geojson, i18n, localeName, packageDefinition.version, officialSources);
+    const html = renderLocale(shell, css + "\n" + discoveryCss, runtime, artifact, geojson, i18n, localeName, packageDefinition.version, officialSources, statisticalReview);
     await mkdir(dirname(outputPath), { recursive: true });
     await writeText(outputPath, html);
     outputs[localeName] = { path: outputPath, bytes: Buffer.byteLength(html) };
