@@ -1,5 +1,5 @@
 {
-  "reviewed_date": "2026-12-06",
+  "reviewed_date": "2026-12-09",
   "items": [
     {
       "id": "unesco-teachers-2024",
@@ -2139,15 +2139,15 @@
       "topic": "business",
       "review_scope": "official_summary",
       "review_note": {
-        "es": "Ficha, signatura LC/TS.2026/122 y resumen oficial recuperados mediante el índice del buscador (noviembre de 2026, 75 páginas); la apertura directa automatizada de cepal.org devolvió HTTP 403. No se incorporaron sus estimaciones a las series estadísticas de Eurostat ni se leyó el PDF completo.",
-        "en": "Official record, symbol LC/TS.2026/122 and summary retrieved through the search index (November 2026, 75 pages); direct automated opening of cepal.org returned HTTP 403. Its estimates were not merged into Eurostat statistical series and the PDF was not read in full."
+        "es": "Contrastado con la nota metodológica de la ficha oficial «Las grandes empresas lideran la adopción de IA». Las cifras modeladas no se incorporan a las series de observación directa del Observatorio.",
+        "en": "Cross-checked against the methodological note on the official ECLAC page “Las grandes empresas lideran la adopción de IA”. Model estimates are not added to the Observatory’s direct-observation series."
       },
       "license_note": "Reseña propia y enlace a la fuente oficial pública; no se aloja el PDF ni su portada. Consultar las condiciones de reutilización del editor. / Original review and link to the public official source; PDF and cover are not hosted. Check the publisher’s reuse terms.",
       "es": {
         "title": "Adopción empresarial de IA en América Latina: comparativa regional e internacional",
-        "summary": "Estudio comparativo sobre el uso efectivo de inteligencia artificial en empresas de 17 países latinoamericanos frente al referente de la OCDE. Reporta brechas marcadas entre economías y por tamaño de empresa —con rezago crítico en mipymes— y propone medidas de medición estadística, talento, asistencia técnica y financiamiento.",
+        "summary": "La CEPAL estima la adopción empresarial de IA en 17 países de América Latina y la compara con un grupo de referencia de la OCDE. Para América Latina aplica un modelo econométrico; las cifras del grupo de referencia proceden de encuestas oficiales de empresas de 10 o más empleados donde están disponibles. Para Chile, México, Colombia y Costa Rica se usan estimaciones ante la falta de datos oficiales de 2025. El estudio identifica brechas por tamaño de empresa.",
         "takeaways": [
-          "Comparativa de adopción empresarial en 17 países frente a la OCDE",
+          "Estimaciones regionales y encuestas de referencia no son el mismo tipo de evidencia",
           "Asimetrías profundas entre grandes empresas y mipymes",
           "Agenda de talento, asistencia técnica y medición homogénea"
         ],
@@ -2155,16 +2155,16 @@
       },
       "en": {
         "title": "Enterprise AI adoption in Latin America: regional and international comparison",
-        "summary": "Comparative study of effective AI adoption across enterprises in 17 Latin American countries benchmarked against OECD averages. It highlights wide disparities across countries and firm sizes—with acute barriers for MSMEs—and outlines policy recommendations on measurement, human capital, technical assistance and finance.",
+        "summary": "ECLAC estimates business AI adoption across 17 Latin American countries and compares the results with an OECD benchmark. Latin American values are model-based. The benchmark draws on official surveys of firms with 10 or more employees where available. Model estimates are used for Chile, Mexico, Colombia and Costa Rica because official 2025 data are unavailable. The study identifies gaps by firm size.",
         "takeaways": [
-          "Enterprise AI adoption benchmarked across 17 LAC countries vs OECD",
+          "Regional estimates and benchmark survey data are different types of evidence",
           "Sharp structural gap between large firms and MSMEs",
           "Policy agenda on measurement, skills, technical support and finance"
         ],
         "audience": "Business associations, MSMEs, productivity agencies and advisors"
       },
       "added_date": "2026-12-06",
-      "reviewed_date": "2026-12-06",
+      "reviewed_date": "2026-12-09",
       "pages": 75,
       "edition": "LC/TS.2026/122",
       "authors": [
@@ -2356,6 +2356,112 @@
       ],
       "publication_type": "guide",
       "document_type": "practitioner_guide"
+    },
+    {
+      "id": "oecd-digital-education-lithuania-2026",
+      "organization": "OCDE",
+      "year": 2026,
+      "original_title": "OECD Review of Digital Education Policy in Lithuania",
+      "original_language": "en",
+      "source_url": "https://www.oecd.org/en/publications/oecd-review-of-digital-education-policy-in-lithuania_60dfcafb-en.html",
+      "topic": "education",
+      "review_scope": "selected_sections",
+      "license_note": "Reseña propia y enlace a la fuente oficial. No se aloja el documento. / Original summary with a link to the official source. The document is not hosted here.",
+      "es": {
+        "title": "Política de educación digital en Lituania",
+        "summary": "La OCDE examina cómo Lituania puede aprovechar su conectividad y sus plataformas para mejorar la enseñanza. Recomienda aclarar responsabilidades sobre datos e IA y reforzar el apoyo a docentes y centros. Es una revisión de políticas públicas: no evalúa el efecto causal de la IA sobre el aprendizaje.",
+        "takeaways": [
+          "Revisión publicada el 8 de diciembre de 2026",
+          "Gobernanza, financiación, formación docente y evaluación escolar",
+          "Caso nacional para estudiar cómo se pasa de infraestructura a práctica pedagógica"
+        ],
+        "audience": "Docentes, líderes escolares y responsables de política educativa"
+      },
+      "en": {
+        "title": "Digital education policy in Lithuania",
+        "summary": "The OECD examines how Lithuania can use its connectivity and platforms to improve teaching. It recommends clarifying responsibilities for data and AI and strengthening support for teachers and schools. This policy review does not estimate the causal effect of AI on learning.",
+        "takeaways": [
+          "Review published on 8 December 2026",
+          "Governance, funding, teacher development and school evaluation",
+          "A national case on moving from infrastructure to teaching practice"
+        ],
+        "audience": "Teachers, school leaders and education policymakers"
+      },
+      "added_date": "2026-12-09",
+      "reviewed_date": "2026-12-09",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "oecd-economic-outlook-ai-adoption-2026",
+      "organization": "OCDE",
+      "year": 2026,
+      "original_title": "Adopting Artificial Intelligence: From technological promise to economic gains",
+      "original_language": "en",
+      "source_url": "https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "topic": "business",
+      "review_scope": "selected_sections",
+      "license_note": "Reseña propia y enlace a la fuente oficial. No se aloja el documento. / Original summary with a link to the official source. The document is not hosted here.",
+      "es": {
+        "title": "Adopción de IA: del ahorro de tiempo a la productividad",
+        "summary": "El capítulo del Panorama Económico de la OCDE distingue el uso de IA, los cambios en las tareas y los resultados empresariales. La nota 23 cita una mediana de tres horas semanales de ahorro declarado por usuarios de IA de la zona euro. El informe advierte que no está claro cuánto de ese ahorro se traduce en mayor producción de las empresas.",
+        "takeaways": [
+          "Capítulo publicado el 4 de diciembre de 2026",
+          "El ahorro de tiempo se declara en una encuesta",
+          "La cifra no mide productividad empresarial ni adopción en América Latina"
+        ],
+        "audience": "Dirección empresarial, equipos de operaciones y responsables de evaluación"
+      },
+      "en": {
+        "title": "AI adoption: from time savings to productivity",
+        "summary": "The OECD Economic Outlook chapter distinguishes AI use, changes in tasks and firm outcomes. Note 23 cites a median self-reported saving of three hours per week among AI users in the euro area. The report cautions that it remains unclear how much of that time saving translates into higher firm output.",
+        "takeaways": [
+          "Chapter published on 4 December 2026",
+          "Time savings are self-reported in a survey",
+          "The figure does not measure firm productivity or adoption in Latin America"
+        ],
+        "audience": "Business leaders, operations teams and evaluators"
+      },
+      "added_date": "2026-12-09",
+      "reviewed_date": "2026-12-09",
+      "document_type": "institutional_report"
+    },
+    {
+      "id": "oecd-pisa-2025-colombia-ai-schoolwork",
+      "organization": "OCDE",
+      "year": 2026,
+      "original_title": "Education GPS: Colombia, student performance (PISA 2025)",
+      "original_language": "en",
+      "source_url": "https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=COL&topic=PI",
+      "topic": "education",
+      "review_scope": "selected_sections",
+      "review_note": {
+        "es": "Perfil Education GPS y definición del indicador en la Figura 1 de la nota país PISA 2025 de Colombia. No se infiere una diferencia estadísticamente significativa respecto al promedio de la OCDE.",
+        "en": "Education GPS profile and the indicator definition in Figure 1 of the PISA 2025 Colombia country note. No statistically significant difference from the OECD average is inferred."
+      },
+      "license_note": "Reseña propia y enlace a la fuente oficial. No se aloja el documento. / Original summary with a link to the official source. The document is not hosted here.",
+      "es": {
+        "title": "Colombia: evaluación de información generada por IA en PISA 2025",
+        "summary": "En el perfil de Colombia, la OCDE informa que el 63,5 % del alumnado de 15 años en PISA declaró que evaluaba en clase la calidad de información generada por chatbots al menos algunas veces. El promedio de la OCDE fue 62,6 %. Es una práctica declarada por estudiantes, no una prueba de su capacidad para verificar respuestas de IA.",
+        "takeaways": [
+          "Datos de PISA 2025 difundidos en 2026",
+          "Población: alumnado de 15 años representado por PISA",
+          "Mantener separado de TALIS, de las series de adopción y de las puntuaciones PISA-CIMA"
+        ],
+        "audience": "Docentes, investigadores en educación y responsables de evaluación"
+      },
+      "en": {
+        "title": "Colombia: evaluating AI-generated information in PISA 2025",
+        "summary": "In its Colombia profile, the OECD reports that 63.5% of 15-year-old students represented by PISA said they assessed the quality of information generated by chatbots in class at least sometimes. The OECD average was 62.6%. This is a student-reported practice, not a test of students’ ability to verify AI answers.",
+        "takeaways": [
+          "PISA 2025 data released in 2026",
+          "Population: 15-year-old students represented by PISA",
+          "Keep distinct from TALIS, adoption series and PISA-CIMA scores"
+        ],
+        "audience": "Teachers, education researchers and assessment leads"
+      },
+      "added_date": "2026-12-09",
+      "reviewed_date": "2026-12-09",
+      "document_type": "institutional_report"
     }
   ]
 }
