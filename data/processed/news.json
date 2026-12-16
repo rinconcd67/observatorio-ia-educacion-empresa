@@ -1,15 +1,33 @@
 {
-  "checked_at": "2026-12-16T05:01:54.157Z",
+  "checked_at": "2026-12-16T20:17:55.832Z",
   "items": [
     {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published_at": "2026-12-15T18:00:00.000Z",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "published_at": "2026-12-16T16:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "published_at": "2026-12-16T00:00:00.000Z",
       "source": "OpenAI"
     },
     {
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00.000Z",
       "source": "OpenAI"
     },
@@ -30,24 +48,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
       "published_at": "2026-12-15T15:00:00.000Z",
       "source": "Google AI"
-    },
-    {
-      "title": "3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "published_at": "2026-12-15T14:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_at": "2026-12-15T06:00:00.000Z",
-      "source": "OpenAI"
     },
     {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-16T05:01:54.157Z"
+      "last_successful_at": "2026-12-16T20:17:55.832Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-16T05:01:54.157Z"
+      "last_successful_at": "2026-12-16T20:17:55.832Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-16T05:01:54.157Z"
+      "last_successful_at": "2026-12-16T20:17:55.832Z"
     }
   ]
 }
