@@ -1,6 +1,30 @@
 {
-  "checked_at": "2026-12-16T20:17:55.832Z",
+  "checked_at": "2026-12-17T17:13:22.089Z",
   "items": [
+    {
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "published_at": "2026-12-17T14:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-16T17:00:00.000Z",
+      "source": "Google AI"
+    },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -20,34 +44,10 @@
       "source": "OpenAI"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00.000Z",
       "source": "OpenAI"
-    },
-    {
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "published_at": "2026-12-15T18:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "published_at": "2026-12-15T17:30:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "published_at": "2026-12-15T15:00:00.000Z",
-      "source": "Google AI"
     },
     {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-16T20:17:55.832Z"
+      "last_successful_at": "2026-12-17T17:13:22.089Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-16T20:17:55.832Z"
+      "last_successful_at": "2026-12-17T17:13:22.089Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-16T20:17:55.832Z"
+      "last_successful_at": "2026-12-17T17:13:22.089Z"
     }
   ]
 }
