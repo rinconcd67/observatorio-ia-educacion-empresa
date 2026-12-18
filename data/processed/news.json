@@ -1,6 +1,24 @@
 {
-  "checked_at": "2026-12-17T17:13:22.089Z",
+  "checked_at": "2026-12-18T16:47:11.902Z",
   "items": [
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "source": "Google AI"
+    },
     {
       "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -20,12 +38,6 @@
       "source": "OpenAI"
     },
     {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "published_at": "2026-12-16T17:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "published_at": "2026-12-16T16:00:00.000Z",
@@ -35,18 +47,6 @@
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "published_at": "2026-12-16T00:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "published_at": "2026-12-15T18:00:00.000Z",
       "source": "OpenAI"
     },
     {
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-17T17:13:22.089Z"
+      "last_successful_at": "2026-12-18T16:47:11.902Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-17T17:13:22.089Z"
+      "last_successful_at": "2026-12-18T16:47:11.902Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-17T17:13:22.089Z"
+      "last_successful_at": "2026-12-18T16:47:11.902Z"
     }
   ]
 }
