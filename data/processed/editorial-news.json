@@ -1,7 +1,17 @@
 {
-  "reviewed_date": "2026-12-09",
+  "reviewed_date": "2026-12-20",
   "policy": "Verified editorial selections, preserved independently of RSS refreshes",
   "items": [
+    {
+      "title": "Nuevo libro abierto: Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
+      "title_es": "Nuevo libro abierto: Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
+      "title_en": "New open-access book: Periodic Table of AI in University Teaching and Research (v4.0)",
+      "url": "https://doi.org/10.5281/zenodo.25438849",
+      "published_at": "2026-12-20",
+      "source": "Observatorio Global de IA · Zenodo",
+      "library_id": "tabla-periodica-ia-universidad-2026",
+      "status": "active"
+    },
     {
       "title": "OCDE: cómo pasar de la conectividad escolar a una mejor enseñanza",
       "title_es": "OCDE: cómo pasar de la conectividad escolar a una mejor enseñanza",

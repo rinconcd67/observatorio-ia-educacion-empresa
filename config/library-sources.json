@@ -29,7 +29,9 @@
     "www.un.org",
     "airisk.mit.edu",
     "digital.gob.es",
-    "www.undp.org"
+    "www.undp.org",
+    "zenodo.org",
+    "doi.org"
   ],
   "discovery_sources": [
     {

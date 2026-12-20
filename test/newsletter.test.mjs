@@ -26,9 +26,11 @@ test("buildNewsletterEdition produce edicion con lecturas recientes y Claude Cod
   assert.equal(edition.totals.skills_items, skills.items.length);
   assert.equal(edition.featured_skills.length, 3);
   assert.equal(edition.featured_skills[0].id, "anthropic-claude-code-101");
-  assert.ok(
-    edition.library_highlights.some((item) => item.organization === "CEPAL"),
-    "Debe priorizar incorporaciones recientes (CEPAL)"
+  const newest = [...library.items].sort((a, b) => (b.added_date || "").localeCompare(a.added_date || ""))[0];
+  assert.equal(
+    edition.library_highlights[0].id,
+    newest.id,
+    "Debe priorizar la incorporación más reciente de la Biblioteca"
   );
 });
 
@@ -47,7 +49,7 @@ test("renderRssFeed genera XML RSS 2.0 valido con enlaces canonicos", async () =
   assert.match(xmlEs, /<rss version="2\.0" xmlns:atom="http:\/\/www\.w3\.org\/2005\/Atom">/);
   assert.match(xmlEs, /<atom:link href="https:\/\/rinconcd67\.github\.io\/observatorio-ia-educacion-empresa\/boletin\/feed\.xml"/);
   assert.match(xmlEs, /anthropic-claude-code-101/);
-  assert.match(xmlEs, /CEPAL/);
+  assert.match(xmlEs, new RegExp(edition.library_highlights[0].id));
 
   const xmlEn = renderRssFeed(edition, "en", base);
   assert.match(xmlEn, /<language>en<\/language>/);
