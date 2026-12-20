@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:16:17.655Z",
+  "generated_at": "2026-12-20T07:00:57.294Z",
   "mode": "offline",
   "catalog_reviewed_date": "2026-12-20",
   "policy": "Proposal queue only. Catalog and publication are never modified. Byte changes require editorial assessment.",
@@ -137,7 +137,7 @@
   },
   "validation": {
     "valid": true,
-    "item_count": 65,
+    "item_count": 66,
     "issues": []
   },
   "checks": [

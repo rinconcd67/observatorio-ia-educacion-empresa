@@ -3,6 +3,16 @@
   "policy": "Verified editorial selections, preserved independently of RSS refreshes",
   "items": [
     {
+      "title": "New open-access book: Human-Sovereign AI in the University (International Edition v1.0)",
+      "title_es": "Nueva edición internacional en inglés: Human-Sovereign AI in the University (v1.0)",
+      "title_en": "New open-access book: Human-Sovereign AI in the University (International Edition v1.0)",
+      "url": "https://doi.org/10.5281/zenodo.25441668",
+      "published_at": "2026-12-20",
+      "source": "Global AI Observatory · Zenodo EN",
+      "library_id": "human-sovereign-ai-university-2026",
+      "status": "active"
+    },
+    {
       "title": "Nuevo libro abierto: Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
       "title_es": "Nuevo libro abierto: Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
       "title_en": "New open-access book: Periodic Table of AI in University Teaching and Research (v4.0)",

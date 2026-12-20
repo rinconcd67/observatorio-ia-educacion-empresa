@@ -2508,6 +2508,52 @@
       ],
       "publication_type": "book",
       "document_type": "book"
+    },
+    {
+      "id": "human-sovereign-ai-university-2026",
+      "organization": "Observatorio Global de IA",
+      "year": 2026,
+      "original_title": "Human-Sovereign AI in the University: A Periodic Table Framework for Learning Sciences, Research Integrity, and Governance",
+      "original_language": "en",
+      "source_url": "https://doi.org/10.5281/zenodo.25441668",
+      "document_url": "https://zenodo.org/records/25441668",
+      "topic": "education",
+      "review_scope": "full_text",
+      "review_note": {
+        "es": "Edición internacional en inglés (v1.0, 58 páginas, CC BY 4.0) depositada en Zenodo (DOI v1.0: 10.5281/zenodo.25441668; Concept DOI: 10.5281/zenodo.25441667), vinculada mediante isDerivedFrom a la edición en español v4.0 (10.5281/zenodo.25438849). Incluye portada editorial Estilo B, póster en fondo claro con símbolos nemotécnicos en inglés (con correspondencia ES: 1:1), PDF con propiedades de autoría y copyright integradas, PNG y CITATION.cff.",
+        "en": "International English edition (v1.0, 58 pages, CC BY 4.0) deposited on Zenodo (v1.0 DOI: 10.5281/zenodo.25441668; Concept DOI: 10.5281/zenodo.25441667), formally linked via isDerivedFrom to the Spanish v4.0 edition (10.5281/zenodo.25438849). Includes the Style B editorial cover, light-background poster with English mnemonic symbols (1:1 ES cross-map), PDF with embedded Author/Copyright metadata, PNG and CITATION.cff."
+      },
+      "license_note": "© 2026 César David Rincón Godoy. Licencia abierta Creative Commons Attribution 4.0 International (CC BY 4.0). / Open Creative Commons Attribution 4.0 International (CC BY 4.0) licence; moral and intellectual authorship retained by the author.",
+      "es": {
+        "title": "Human-Sovereign AI in the University (Edición internacional en inglés v1.0)",
+        "summary": "Monografía y manual operativo en inglés de 58 páginas (transcreación académica para universidades de EE. UU., Reino Unido, Canadá, Australia y Europa) que organiza 20 elementos nemotécnicos en inglés, 5 dimensiones y 4 niveles de madurez bajo gobernanza de soberanía humana (human-in-command). Abre con el manifiesto Why \"Human-in-the-Loop\" Is No Longer Enough e integra ciencias del aprendizaje, teoría de la carga cognitiva, el Ciclo de Investigación Abierta, el benchmarking de tres tradiciones occidentales (EE. UU., Europa/Reino Unido e Hispanoamérica), cinco anclajes no simulables, PRISMA-trAIce, PRISMA-AI y RAISE, estadística reproducible universal (SPSS, Jamovi, JASP, Stata, Excel, R y Python) y rigor cualitativo y mixto (ATLAS.ti, NVivo y MAXQDA).",
+        "takeaways": [
+          "20 símbolos nemotécnicos en inglés con correspondencia 1:1 a la edición española v4.0",
+          "Portada editorial Estilo B y lámina en fondo claro con la paleta institucional del Observatorio",
+          "Plantillas AIAS y COPE/ICMJE, rúbrica de 5 a 20 puntos, hoja de ruta de 90 días y 4 talleres de 60 minutos"
+        ],
+        "audience": "Rectorías, decanaturas, comités de gobernanza, docentes universitarios e investigadores internacionales"
+      },
+      "en": {
+        "title": "Human-Sovereign AI in the University (International Edition v1.0)",
+        "summary": "Open-access 58-page monograph and field manual designed for US, UK, Canadian, Australian, and European higher education. Organizes 20 English mnemonic elements (1:1 cross-mapped to Spanish v4.0), 5 institutional dimensions, and 4 maturity levels under human-in-command sovereignty. Opens with the manifesto Why \"Human-in-the-Loop\" Is No Longer Enough and integrates learning sciences and Cognitive Load Theory, the five-phase Open Research Cycle, a comparative benchmark of US, European/UK, and Hispanic-American methodological traditions under LLM pressure, five non-simulable anchors, PRISMA-trAIce, PRISMA-AI, and RAISE safeguards, tool-agnostic reproducible statistics (SPSS, Jamovi, JASP, Stata, Excel, R, and Python), and qualitative/mixed-methods rigor (ATLAS.ti, NVivo, and MAXQDA).",
+        "takeaways": [
+          "20 English mnemonic elements cross-mapped 1:1 to Spanish v4.0 on a crisp light-background poster",
+          "Style B editorial cover and design system aligned with the Global AI Observatory palette",
+          "Copy-ready AIAS and COPE/ICMJE templates, 5-to-20 maturity rubric, 90-day rollout plan, and four 60-minute workshops"
+        ],
+        "audience": "Provosts, deans, governance committees, university faculty, doctoral advisors, and journal reviewers"
+      },
+      "added_date": "2026-12-20",
+      "reviewed_date": "2026-12-20",
+      "published_date": "2026-12-20",
+      "pages": 58,
+      "edition": "v1.0 EN",
+      "authors": [
+        "César David Rincón Godoy"
+      ],
+      "publication_type": "book",
+      "document_type": "book"
     }
   ]
 }
