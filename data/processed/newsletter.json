@@ -1,98 +1,98 @@
 {
-  "edition_date": "2026-12-06",
-  "issue_id": "pulse-2026-12-06",
+  "edition_date": "2026-12-20",
+  "issue_id": "pulse-2026-12-20",
   "snapshot_cut_off": "2026-11-10",
-  "library_reviewed_date": "2026-12-06",
+  "library_reviewed_date": "2026-12-20",
   "skills_reviewed_date": "2026-12-06",
   "totals": {
     "countries": 218,
     "observations": 5280,
     "active_sources": 11,
     "healthy_sources": 11,
-    "library_items": 61,
+    "library_items": 65,
     "skills_items": 15
   },
   "news": [
     {
-      "source": "OpenAI",
-      "published_at": "2026-12-05",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    },
-    {
-      "source": "OpenAI",
-      "published_at": "2026-12-04",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
-    {
-      "source": "OpenAI",
-      "published_at": "2026-12-04",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    },
-    {
       "source": "Google AI",
-      "published_at": "2026-12-03",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "published_at": "2026-12-18",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "source": "OpenAI",
+      "published_at": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "source": "OpenAI",
+      "published_at": "2026-12-18",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "source": "OpenAI",
+      "published_at": "2026-12-18",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
     }
   ],
   "library_highlights": [
     {
-      "id": "cepal-elac2028-digital-ai-agenda-2026",
-      "organization": "CEPAL",
+      "id": "tabla-periodica-ia-universidad-2026",
+      "organization": "Observatorio Global de IA",
       "year": 2026,
-      "added_date": "2026-12-06",
+      "added_date": "2026-12-20",
       "es": {
-        "title": "Agenda Digital e Inteligencia Artificial eLAC2028",
-        "summary": "Hoja de ruta intergubernamental aprobada en la X Conferencia Ministerial sobre la Sociedad de la Información y la Transformación Digital (São Paulo, 1 y 2 de diciembre de 2026). Integra transversalmente la inteligencia artificial en 36 objetivos y 11 metas hacia 2028, priorizando infraestructura de datos, soberanía digital gestionada y desarrollo productivo."
+        "title": "Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
+        "summary": "Guía pedagógica abierta de 57 páginas que organiza 20 elementos, 5 dimensiones y 4 niveles de madurez para enseñar, investigar y gobernar los modelos grandes de lenguaje (LLM) en educación superior desde la neuroeducación y la soberanía humana. Incorpora el Ciclo de Investigación Abierta en cinco fases, un análisis comparado de las tradiciones metodológicas hispanoamericana, estadounidense y europea frente a los LLM, cinco anclajes no simulables, protocolos PRISMA-trAIce, PRISMA-AI y RAISE, análisis estadístico reproducible (SPSS, Jamovi, JASP, Stata, Excel, R y Python) y rigor cualitativo y mixto (JARS-Qual y JARS-Mixed con ATLAS.ti, NVivo y MAXQDA)."
       },
       "en": {
-        "title": "Digital and AI Agenda for Latin America and the Caribbean (eLAC2028)",
-        "summary": "Intergovernmental roadmap adopted at the Tenth Ministerial Conference on the Information Society and Digital Transformation (São Paulo, 1–2 December 2026). It integrates artificial intelligence across 36 objectives and 11 strategic targets through 2028, prioritising data infrastructure, managed digital sovereignty and productive development."
+        "title": "Periodic Table of AI in University Teaching and Research (v4.0, Spanish)",
+        "summary": "Open-access 57-page pedagogical book organising 20 elements, 5 dimensions and 4 maturity levels to teach, research and govern large language models (LLMs) in higher education through neuroeducation and human sovereignty. It features the five-phase Open Research Cycle, a comparative benchmark of Hispanic-American, US and European methodological traditions against LLMs, five non-simulable verification anchors, PRISMA-trAIce, PRISMA-AI and RAISE protocols, reproducible statistical analysis (SPSS, Jamovi, JASP, Stata, Excel, R and Python) and qualitative and mixed-methods rigour (JARS-Qual and JARS-Mixed with ATLAS.ti, NVivo and MAXQDA). Published in Spanish under CC BY 4.0."
       }
     },
     {
-      "id": "cepal-connect-to-transform-value-ai-2026",
-      "organization": "CEPAL",
+      "id": "oecd-digital-education-lithuania-2026",
+      "organization": "OCDE",
       "year": 2026,
-      "added_date": "2026-12-06",
+      "added_date": "2026-12-09",
       "es": {
-        "title": "De conectar a transformar: apropiación de valor con IA",
-        "summary": "Documento institucional de posición preparado para la X Conferencia Ministerial sobre la Sociedad de la Información. Plantea que conectar a la región ya no basta: es preciso construir capacidades selectivas para integrarse a la cadena global de la IA, transformar procesos productivos y gestionar interdependencias tecnológicas sin perder margen de decisión."
+        "title": "Política de educación digital en Lituania",
+        "summary": "La OCDE examina cómo Lituania puede aprovechar su conectividad y sus plataformas para mejorar la enseñanza. Recomienda aclarar responsabilidades sobre datos e IA y reforzar el apoyo a docentes y centros. Es una revisión de políticas públicas: no evalúa el efecto causal de la IA sobre el aprendizaje."
       },
       "en": {
-        "title": "From connectivity to transformation: value appropriation in the AI era",
-        "summary": "Institutional position document prepared for the Tenth Ministerial Conference on the Information Society. It argues that basic connectivity is no longer enough: the region needs selective capabilities to join the global AI value chain, transform productive processes and manage technological interdependencies."
+        "title": "Digital education policy in Lithuania",
+        "summary": "The OECD examines how Lithuania can use its connectivity and platforms to improve teaching. It recommends clarifying responsibilities for data and AI and strengthening support for teachers and schools. This policy review does not estimate the causal effect of AI on learning."
       }
     },
     {
-      "id": "cepal-digital-transformation-elac2026-2028-2026",
-      "organization": "CEPAL",
+      "id": "oecd-economic-outlook-ai-adoption-2026",
+      "organization": "OCDE",
       "year": 2026,
-      "added_date": "2026-12-06",
+      "added_date": "2026-12-09",
       "es": {
-        "title": "Estado de la transformación digital: balance eLAC2026 y bases eLAC2028",
-        "summary": "Informe técnico de seguimiento que evalúa el avance de las metas e indicadores de la Agenda Digital eLAC2026 en conectividad, gobernanza, seguridad digital, adopción empresarial de tecnologías e inteligencia artificial, estableciendo la línea de base para el ciclo eLAC2028."
+        "title": "Adopción de IA: del ahorro de tiempo a la productividad",
+        "summary": "El capítulo del Panorama Económico de la OCDE distingue el uso de IA, los cambios en las tareas y los resultados empresariales. La nota 23 cita una mediana de tres horas semanales de ahorro declarado por usuarios de IA de la zona euro. El informe advierte que no está claro cuánto de ese ahorro se traduce en mayor producción de las empresas."
       },
       "en": {
-        "title": "State of digital transformation: eLAC2026 review and eLAC2028 foundations",
-        "summary": "Technical monitoring report assessing progress toward eLAC2026 targets across connectivity, governance, digital security, enterprise technology adoption and artificial intelligence, establishing the analytical baseline for eLAC2028."
+        "title": "AI adoption: from time savings to productivity",
+        "summary": "The OECD Economic Outlook chapter distinguishes AI use, changes in tasks and firm outcomes. Note 23 cites a median self-reported saving of three hours per week among AI users in the euro area. The report cautions that it remains unclear how much of that time saving translates into higher firm output."
       }
     },
     {
-      "id": "cepal-enterprise-ai-adoption-lac-2026",
-      "organization": "CEPAL",
+      "id": "oecd-pisa-2025-colombia-ai-schoolwork",
+      "organization": "OCDE",
       "year": 2026,
-      "added_date": "2026-12-06",
+      "added_date": "2026-12-09",
       "es": {
-        "title": "Adopción empresarial de IA en América Latina: comparativa regional e internacional",
-        "summary": "Estudio comparativo sobre el uso efectivo de inteligencia artificial en empresas de 17 países latinoamericanos frente al referente de la OCDE. Reporta brechas marcadas entre economías y por tamaño de empresa —con rezago crítico en mipymes— y propone medidas de medición estadística, talento, asistencia técnica y financiamiento."
+        "title": "Colombia: evaluación de información generada por IA en PISA 2025",
+        "summary": "En el perfil de Colombia, la OCDE informa que el 63,5 % del alumnado de 15 años en PISA declaró que evaluaba en clase la calidad de información generada por chatbots al menos algunas veces. El promedio de la OCDE fue 62,6 %. Es una práctica declarada por estudiantes, no una prueba de su capacidad para verificar respuestas de IA."
       },
       "en": {
-        "title": "Enterprise AI adoption in Latin America: regional and international comparison",
-        "summary": "Comparative study of effective AI adoption across enterprises in 17 Latin American countries benchmarked against OECD averages. It highlights wide disparities across countries and firm sizes—with acute barriers for MSMEs—and outlines policy recommendations on measurement, human capital, technical assistance and finance."
+        "title": "Colombia: evaluating AI-generated information in PISA 2025",
+        "summary": "In its Colombia profile, the OECD reports that 63.5% of 15-year-old students represented by PISA said they assessed the quality of information generated by chatbots in class at least sometimes. The OECD average was 62.6%. This is a student-reported practice, not a test of students’ ability to verify AI answers."
       }
     }
   ],

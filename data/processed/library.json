@@ -1,5 +1,5 @@
 {
-  "reviewed_date": "2026-12-09",
+  "reviewed_date": "2026-12-20",
   "items": [
     {
       "id": "unesco-teachers-2024",
@@ -2462,6 +2462,52 @@
       "added_date": "2026-12-09",
       "reviewed_date": "2026-12-09",
       "document_type": "institutional_report"
+    },
+    {
+      "id": "tabla-periodica-ia-universidad-2026",
+      "organization": "Observatorio Global de IA",
+      "year": 2026,
+      "original_title": "Tabla periódica de la IA en la docencia e investigación universitaria: guía pedagógica abierta desde la neuroeducación",
+      "original_language": "es",
+      "source_url": "https://doi.org/10.5281/zenodo.25438849",
+      "document_url": "https://zenodo.org/records/25438849",
+      "topic": "education",
+      "review_scope": "full_text",
+      "review_note": {
+        "es": "Obra original del director del Observatorio (edición v4.0, 57 páginas, licencia CC BY 4.0) depositada en acceso abierto en Zenodo (DOI v4.0: 10.5281/zenodo.25438849; Concept DOI permanente: 10.5281/zenodo.25438848). Incluye lámina central en fondo claro, PDF vectorial, PNG de alta resolución y CITATION.cff.",
+        "en": "Original open-access work by the Observatory director (edition v4.0, 57 pages, CC BY 4.0 licence) deposited on Zenodo (v4.0 DOI: 10.5281/zenodo.25438849; permanent Concept DOI: 10.5281/zenodo.25438848). Includes the light-background periodic table poster, vector PDF, high-resolution PNG and CITATION.cff."
+      },
+      "license_note": "Licencia abierta Creative Commons Attribution 4.0 International (CC BY 4.0). Libre para descargar, adaptar en el aula y citar con atribución. / Open Creative Commons Attribution 4.0 International (CC BY 4.0) licence. Free to download, adapt in teaching and cite with attribution.",
+      "es": {
+        "title": "Tabla periódica de la IA en la docencia e investigación universitaria (v4.0)",
+        "summary": "Guía pedagógica abierta de 57 páginas que organiza 20 elementos, 5 dimensiones y 4 niveles de madurez para enseñar, investigar y gobernar los modelos grandes de lenguaje (LLM) en educación superior desde la neuroeducación y la soberanía humana. Incorpora el Ciclo de Investigación Abierta en cinco fases, un análisis comparado de las tradiciones metodológicas hispanoamericana, estadounidense y europea frente a los LLM, cinco anclajes no simulables, protocolos PRISMA-trAIce, PRISMA-AI y RAISE, análisis estadístico reproducible (SPSS, Jamovi, JASP, Stata, Excel, R y Python) y rigor cualitativo y mixto (JARS-Qual y JARS-Mixed con ATLAS.ti, NVivo y MAXQDA).",
+        "takeaways": [
+          "Lámina en fondo claro con 20 elementos, 5 dimensiones, 4 niveles, 5 fórmulas y 6 combinaciones explosivas",
+          "Ciclo de Investigación Abierta, benchmarking de tres tradiciones occidentales y cinco anclajes no simulables",
+          "PRISMA-trAIce/RAISE, estadística reproducible universal, rigor cualitativo y mixto, plantillas, rúbrica y 4 microtalleres"
+        ],
+        "audience": "Docentes universitarios, investigadores, coordinadores curriculares, directivos académicos y estudiantes de posgrado"
+      },
+      "en": {
+        "title": "Periodic Table of AI in University Teaching and Research (v4.0, Spanish)",
+        "summary": "Open-access 57-page pedagogical book organising 20 elements, 5 dimensions and 4 maturity levels to teach, research and govern large language models (LLMs) in higher education through neuroeducation and human sovereignty. It features the five-phase Open Research Cycle, a comparative benchmark of Hispanic-American, US and European methodological traditions against LLMs, five non-simulable verification anchors, PRISMA-trAIce, PRISMA-AI and RAISE protocols, reproducible statistical analysis (SPSS, Jamovi, JASP, Stata, Excel, R and Python) and qualitative and mixed-methods rigour (JARS-Qual and JARS-Mixed with ATLAS.ti, NVivo and MAXQDA). Published in Spanish under CC BY 4.0.",
+        "takeaways": [
+          "Light-background poster with 20 elements, 5 dimensions, 4 levels, 5 winning formulas and 6 failure modes",
+          "Open Research Cycle, three-tradition Western benchmark and five non-simulable anchors against LLM simulation",
+          "PRISMA-trAIce/RAISE, universal reproducible statistics, qualitative/mixed rigour, syllabus templates, rubric and 4 workshops"
+        ],
+        "audience": "University faculty, researchers, curriculum leads, academic leaders and graduate students"
+      },
+      "added_date": "2026-12-20",
+      "reviewed_date": "2026-12-20",
+      "published_date": "2026-12-20",
+      "pages": 57,
+      "edition": "v4.0",
+      "authors": [
+        "César David Rincón Godoy"
+      ],
+      "publication_type": "book",
+      "document_type": "book"
     }
   ]
 }
