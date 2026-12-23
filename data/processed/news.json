@@ -1,6 +1,24 @@
 {
-  "checked_at": "2026-12-22T17:58:38.034Z",
+  "checked_at": "2026-12-23T17:54:12.591Z",
   "items": [
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00.000Z",
+      "source": "OpenAI"
+    },
     {
       "title": "Opening an OpenAI Office in Canada",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -12,24 +30,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "published_at": "2026-12-21T16:00:00.000Z",
       "source": "Google AI"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T14:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "published_at": "2026-12-21T06:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "published_at": "2026-12-21T05:44:00.000Z",
-      "source": "OpenAI"
     },
     {
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-22T17:58:38.034Z"
+      "last_successful_at": "2026-12-23T17:54:12.591Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-22T17:58:38.034Z"
+      "last_successful_at": "2026-12-23T17:54:12.591Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-22T17:58:38.034Z"
+      "last_successful_at": "2026-12-23T17:54:12.591Z"
     }
   ]
 }
