@@ -1,9 +1,15 @@
 {
-  "checked_at": "2026-12-23T17:54:12.591Z",
+  "checked_at": "2026-12-24T17:44:54.690Z",
   "items": [
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00.000Z",
+      "source": "OpenAI"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "published_at": "2026-12-23T00:00:00.000Z",
       "source": "OpenAI"
     },
@@ -17,12 +23,6 @@
       "title": "An update on OpenAI’s approach to safety cases",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "published_at": "2026-12-22T12:00:00.000Z",
-      "source": "OpenAI"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published_at": "2026-12-22T00:00:00.000Z",
       "source": "OpenAI"
     },
     {
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-23T17:54:12.591Z"
+      "last_successful_at": "2026-12-24T17:44:54.690Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-23T17:54:12.591Z"
+      "last_successful_at": "2026-12-24T17:44:54.690Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-23T17:54:12.591Z"
+      "last_successful_at": "2026-12-24T17:44:54.690Z"
     }
   ]
 }
