@@ -1,6 +1,12 @@
 {
-  "checked_at": "2026-12-24T17:44:54.690Z",
+  "checked_at": "2026-12-28T21:30:06.733Z",
   "items": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "published_at": "2026-12-28T16:00:00.000Z",
+      "source": "Google AI"
+    },
     {
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -44,12 +50,6 @@
       "source": "Google AI"
     },
     {
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "published_at": "2026-12-17T17:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "published_at": "2026-12-14T17:01:03.000Z",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-24T17:44:54.690Z"
+      "last_successful_at": "2026-12-28T21:30:06.733Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-24T17:44:54.690Z"
+      "last_successful_at": "2026-12-28T21:30:06.733Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-24T17:44:54.690Z"
+      "last_successful_at": "2026-12-28T21:30:06.733Z"
     }
   ]
 }
