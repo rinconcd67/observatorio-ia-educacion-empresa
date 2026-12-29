@@ -1,6 +1,18 @@
 {
-  "checked_at": "2026-12-28T21:30:06.733Z",
+  "checked_at": "2026-12-29T18:50:26.678Z",
   "items": [
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "2026-12-29T15:00:00.000Z",
+      "source": "Google AI"
+    },
     {
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -38,18 +50,6 @@
       "source": "Google AI"
     },
     {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "published_at": "2026-12-18T16:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "published_at": "2026-12-17T17:00:00.000Z",
-      "source": "Google AI"
-    },
-    {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "published_at": "2026-12-14T17:01:03.000Z",
@@ -79,19 +79,19 @@
       "name": "OpenAI",
       "url": "https://openai.com/news/rss.xml",
       "status": "ok",
-      "last_successful_at": "2026-12-28T21:30:06.733Z"
+      "last_successful_at": "2026-12-29T18:50:26.678Z"
     },
     {
       "name": "Google AI",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "last_successful_at": "2026-12-28T21:30:06.733Z"
+      "last_successful_at": "2026-12-29T18:50:26.678Z"
     },
     {
       "name": "Microsoft Research",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "status": "ok",
-      "last_successful_at": "2026-12-28T21:30:06.733Z"
+      "last_successful_at": "2026-12-29T18:50:26.678Z"
     }
   ]
 }
